@@ -1,0 +1,776 @@
+feature,mi_score,selected,reason,retained_feature,association,outer_fold,ablation
+incident_severity,0.11813934726057368,True,Retained,,,1,Baseline
+insured_hobbies,0.10486454947068381,False,Excluded by configuration,,,1,Baseline
+property_claim,0.044900639253268926,True,Retained,,,1,Baseline
+auto_model,0.0422198201381503,False,Excluded by configuration,,,1,Baseline
+total_claim_amount,0.034428421614730365,False,Numerical Pearson redundancy,property_claim,0.8349855385797724,1,Baseline
+injury_claim,0.031525718966839644,True,Retained,,,1,Baseline
+vehicle_claim,0.02172379664300994,True,Retained,,,1,Baseline
+collision_type,0.019983129523404884,True,Retained,,,1,Baseline
+incident_type,0.01821336692924129,True,Retained,,,1,Baseline
+incident_hour_of_the_day,0.017498286646251162,True,Retained,,,1,Baseline
+authorities_contacted,0.016360789187283557,True,Retained,,,1,Baseline
+incident_state,0.015823469093080758,False,Excluded by configuration,,,1,Baseline
+umbrella_limit,0.012754648312586976,True,Retained,,,1,Baseline
+insured_occupation,0.010671395372301412,False,Excluded by configuration,,,1,Baseline
+auto_make,0.007571518956333019,False,Excluded by configuration,,,1,Baseline
+age,0.0068525388629858686,False,Excluded by configuration,,,1,Baseline
+property_damage,0.006139070171414185,False,Outside the MI shortlist,,,1,Baseline
+insured_education_level,0.005420332619358342,False,Excluded by configuration,,,1,Baseline
+bodily_injuries,0.003882469196056615,False,Outside the MI shortlist,,,1,Baseline
+insured_relationship,0.0031333355260433488,False,Excluded by configuration,,,1,Baseline
+witnesses,0.0030472853543736383,False,Outside the MI shortlist,,,1,Baseline
+number_of_vehicles_involved,0.0028706066030541044,False,Outside the MI shortlist,,,1,Baseline
+police_report_available,0.0020884186265762994,False,Outside the MI shortlist,,,1,Baseline
+incident_city,0.001737243525733817,False,Excluded by configuration,,,1,Baseline
+policy_csl,0.00046013612622899935,False,Outside the MI shortlist,,,1,Baseline
+policy_state,0.0003660259712875147,False,Excluded by configuration,,,1,Baseline
+policy_deductable,0.00016950392629988542,False,Outside the MI shortlist,,,1,Baseline
+months_as_customer,0.0,False,Outside the MI shortlist,,,1,Baseline
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,1,Baseline
+capital-gains,0.0,False,Excluded by configuration,,,1,Baseline
+capital-loss,0.0,False,Excluded by configuration,,,1,Baseline
+incident_severity,0.11813934726057368,True,Retained,,,1,Pearson + refill
+insured_hobbies,0.10486454947068381,False,Excluded by configuration,,,1,Pearson + refill
+property_claim,0.044900639253268926,True,Retained,,,1,Pearson + refill
+auto_model,0.0422198201381503,False,Excluded by configuration,,,1,Pearson + refill
+total_claim_amount,0.034428421614730365,False,Numerical Pearson redundancy,property_claim,0.8349855385797724,1,Pearson + refill
+injury_claim,0.031525718966839644,True,Retained,,,1,Pearson + refill
+vehicle_claim,0.02172379664300994,True,Retained,,,1,Pearson + refill
+collision_type,0.019983129523404884,True,Retained,,,1,Pearson + refill
+incident_type,0.01821336692924129,True,Retained,,,1,Pearson + refill
+incident_hour_of_the_day,0.017498286646251162,True,Retained,,,1,Pearson + refill
+authorities_contacted,0.016360789187283557,True,Retained,,,1,Pearson + refill
+incident_state,0.015823469093080758,False,Excluded by configuration,,,1,Pearson + refill
+umbrella_limit,0.012754648312586976,True,Retained,,,1,Pearson + refill
+insured_occupation,0.010671395372301412,False,Excluded by configuration,,,1,Pearson + refill
+auto_make,0.007571518956333019,False,Excluded by configuration,,,1,Pearson + refill
+age,0.0068525388629858686,False,Excluded by configuration,,,1,Pearson + refill
+property_damage,0.006139070171414185,True,Retained,,,1,Pearson + refill
+insured_education_level,0.005420332619358342,False,Excluded by configuration,,,1,Pearson + refill
+bodily_injuries,0.003882469196056615,False,Outside the MI shortlist,,,1,Pearson + refill
+insured_relationship,0.0031333355260433488,False,Excluded by configuration,,,1,Pearson + refill
+witnesses,0.0030472853543736383,False,Outside the MI shortlist,,,1,Pearson + refill
+number_of_vehicles_involved,0.0028706066030541044,False,Outside the MI shortlist,,,1,Pearson + refill
+police_report_available,0.0020884186265762994,False,Outside the MI shortlist,,,1,Pearson + refill
+incident_city,0.001737243525733817,False,Excluded by configuration,,,1,Pearson + refill
+policy_csl,0.00046013612622899935,False,Outside the MI shortlist,,,1,Pearson + refill
+policy_state,0.0003660259712875147,False,Excluded by configuration,,,1,Pearson + refill
+policy_deductable,0.00016950392629988542,False,Outside the MI shortlist,,,1,Pearson + refill
+months_as_customer,0.0,False,Outside the MI shortlist,,,1,Pearson + refill
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,1,Pearson + refill
+capital-gains,0.0,False,Excluded by configuration,,,1,Pearson + refill
+capital-loss,0.0,False,Excluded by configuration,,,1,Pearson + refill
+incident_severity,0.11813934726057368,True,Retained,,,1,Categorical NMI
+insured_hobbies,0.10486454947068381,False,Excluded by configuration,,,1,Categorical NMI
+property_claim,0.044900639253268926,True,Retained,,,1,Categorical NMI
+auto_model,0.0422198201381503,False,Excluded by configuration,,,1,Categorical NMI
+total_claim_amount,0.034428421614730365,False,Numerical Pearson redundancy,property_claim,0.8349855385797724,1,Categorical NMI
+injury_claim,0.031525718966839644,True,Retained,,,1,Categorical NMI
+vehicle_claim,0.02172379664300994,True,Retained,,,1,Categorical NMI
+collision_type,0.019983129523404884,True,Retained,,,1,Categorical NMI
+incident_type,0.01821336692924129,True,Retained,,,1,Categorical NMI
+incident_hour_of_the_day,0.017498286646251162,True,Retained,,,1,Categorical NMI
+authorities_contacted,0.016360789187283557,True,Retained,,,1,Categorical NMI
+incident_state,0.015823469093080758,False,Excluded by configuration,,,1,Categorical NMI
+umbrella_limit,0.012754648312586976,True,Retained,,,1,Categorical NMI
+insured_occupation,0.010671395372301412,False,Excluded by configuration,,,1,Categorical NMI
+auto_make,0.007571518956333019,False,Excluded by configuration,,,1,Categorical NMI
+age,0.0068525388629858686,False,Excluded by configuration,,,1,Categorical NMI
+property_damage,0.006139070171414185,True,Retained,,,1,Categorical NMI
+insured_education_level,0.005420332619358342,False,Excluded by configuration,,,1,Categorical NMI
+bodily_injuries,0.003882469196056615,False,Outside the MI shortlist,,,1,Categorical NMI
+insured_relationship,0.0031333355260433488,False,Excluded by configuration,,,1,Categorical NMI
+witnesses,0.0030472853543736383,False,Outside the MI shortlist,,,1,Categorical NMI
+number_of_vehicles_involved,0.0028706066030541044,False,Outside the MI shortlist,,,1,Categorical NMI
+police_report_available,0.0020884186265762994,False,Outside the MI shortlist,,,1,Categorical NMI
+incident_city,0.001737243525733817,False,Excluded by configuration,,,1,Categorical NMI
+policy_csl,0.00046013612622899935,False,Outside the MI shortlist,,,1,Categorical NMI
+policy_state,0.0003660259712875147,False,Excluded by configuration,,,1,Categorical NMI
+policy_deductable,0.00016950392629988542,False,Outside the MI shortlist,,,1,Categorical NMI
+months_as_customer,0.0,False,Outside the MI shortlist,,,1,Categorical NMI
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,1,Categorical NMI
+capital-gains,0.0,False,Excluded by configuration,,,1,Categorical NMI
+capital-loss,0.0,False,Excluded by configuration,,,1,Categorical NMI
+incident_severity,0.11813934726057368,True,Retained,,,1,Tuned singles
+insured_hobbies,0.10486454947068381,False,Excluded by configuration,,,1,Tuned singles
+property_claim,0.044900639253268926,True,Retained,,,1,Tuned singles
+auto_model,0.0422198201381503,False,Excluded by configuration,,,1,Tuned singles
+total_claim_amount,0.034428421614730365,False,Numerical Pearson redundancy,property_claim,0.8349855385797724,1,Tuned singles
+injury_claim,0.031525718966839644,True,Retained,,,1,Tuned singles
+vehicle_claim,0.02172379664300994,True,Retained,,,1,Tuned singles
+collision_type,0.019983129523404884,True,Retained,,,1,Tuned singles
+incident_type,0.01821336692924129,True,Retained,,,1,Tuned singles
+incident_hour_of_the_day,0.017498286646251162,True,Retained,,,1,Tuned singles
+authorities_contacted,0.016360789187283557,True,Retained,,,1,Tuned singles
+incident_state,0.015823469093080758,False,Excluded by configuration,,,1,Tuned singles
+umbrella_limit,0.012754648312586976,True,Retained,,,1,Tuned singles
+insured_occupation,0.010671395372301412,False,Excluded by configuration,,,1,Tuned singles
+auto_make,0.007571518956333019,False,Excluded by configuration,,,1,Tuned singles
+age,0.0068525388629858686,False,Excluded by configuration,,,1,Tuned singles
+property_damage,0.006139070171414185,True,Retained,,,1,Tuned singles
+insured_education_level,0.005420332619358342,False,Excluded by configuration,,,1,Tuned singles
+bodily_injuries,0.003882469196056615,False,Outside the MI shortlist,,,1,Tuned singles
+insured_relationship,0.0031333355260433488,False,Excluded by configuration,,,1,Tuned singles
+witnesses,0.0030472853543736383,False,Outside the MI shortlist,,,1,Tuned singles
+number_of_vehicles_involved,0.0028706066030541044,False,Outside the MI shortlist,,,1,Tuned singles
+police_report_available,0.0020884186265762994,False,Outside the MI shortlist,,,1,Tuned singles
+incident_city,0.001737243525733817,False,Excluded by configuration,,,1,Tuned singles
+policy_csl,0.00046013612622899935,False,Outside the MI shortlist,,,1,Tuned singles
+policy_state,0.0003660259712875147,False,Excluded by configuration,,,1,Tuned singles
+policy_deductable,0.00016950392629988542,False,Outside the MI shortlist,,,1,Tuned singles
+months_as_customer,0.0,False,Outside the MI shortlist,,,1,Tuned singles
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,1,Tuned singles
+capital-gains,0.0,False,Excluded by configuration,,,1,Tuned singles
+capital-loss,0.0,False,Excluded by configuration,,,1,Tuned singles
+incident_severity,0.11813934726057368,True,Retained,,,1,Conditional interactions
+insured_hobbies,0.10486454947068381,False,Excluded by configuration,,,1,Conditional interactions
+property_claim,0.044900639253268926,True,Retained,,,1,Conditional interactions
+auto_model,0.0422198201381503,False,Excluded by configuration,,,1,Conditional interactions
+total_claim_amount,0.034428421614730365,False,Numerical Pearson redundancy,property_claim,0.8349855385797724,1,Conditional interactions
+injury_claim,0.031525718966839644,True,Retained,,,1,Conditional interactions
+vehicle_claim,0.02172379664300994,True,Retained,,,1,Conditional interactions
+collision_type,0.019983129523404884,True,Retained,,,1,Conditional interactions
+incident_type,0.01821336692924129,True,Retained,,,1,Conditional interactions
+incident_hour_of_the_day,0.017498286646251162,True,Retained,,,1,Conditional interactions
+authorities_contacted,0.016360789187283557,True,Retained,,,1,Conditional interactions
+incident_state,0.015823469093080758,False,Excluded by configuration,,,1,Conditional interactions
+umbrella_limit,0.012754648312586976,True,Retained,,,1,Conditional interactions
+insured_occupation,0.010671395372301412,False,Excluded by configuration,,,1,Conditional interactions
+auto_make,0.007571518956333019,False,Excluded by configuration,,,1,Conditional interactions
+age,0.0068525388629858686,False,Excluded by configuration,,,1,Conditional interactions
+property_damage,0.006139070171414185,True,Retained,,,1,Conditional interactions
+insured_education_level,0.005420332619358342,False,Excluded by configuration,,,1,Conditional interactions
+bodily_injuries,0.003882469196056615,False,Outside the MI shortlist,,,1,Conditional interactions
+insured_relationship,0.0031333355260433488,False,Excluded by configuration,,,1,Conditional interactions
+witnesses,0.0030472853543736383,False,Outside the MI shortlist,,,1,Conditional interactions
+number_of_vehicles_involved,0.0028706066030541044,False,Outside the MI shortlist,,,1,Conditional interactions
+police_report_available,0.0020884186265762994,False,Outside the MI shortlist,,,1,Conditional interactions
+incident_city,0.001737243525733817,False,Excluded by configuration,,,1,Conditional interactions
+policy_csl,0.00046013612622899935,False,Outside the MI shortlist,,,1,Conditional interactions
+policy_state,0.0003660259712875147,False,Excluded by configuration,,,1,Conditional interactions
+policy_deductable,0.00016950392629988542,False,Outside the MI shortlist,,,1,Conditional interactions
+months_as_customer,0.0,False,Outside the MI shortlist,,,1,Conditional interactions
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,1,Conditional interactions
+capital-gains,0.0,False,Excluded by configuration,,,1,Conditional interactions
+capital-loss,0.0,False,Excluded by configuration,,,1,Conditional interactions
+incident_severity,0.112527062240191,True,Retained,,,2,Baseline
+insured_hobbies,0.10409102789264896,False,Excluded by configuration,,,2,Baseline
+auto_model,0.03428023334244867,False,Excluded by configuration,,,2,Baseline
+property_claim,0.026625922392091717,True,Retained,,,2,Baseline
+total_claim_amount,0.0264018268423718,False,Numerical Pearson redundancy,property_claim,0.8136553578064706,2,Baseline
+incident_hour_of_the_day,0.02104962307804699,True,Retained,,,2,Baseline
+capital-gains,0.018722719719989733,False,Excluded by configuration,,,2,Baseline
+authorities_contacted,0.018104725263602482,True,Retained,,,2,Baseline
+vehicle_claim,0.017130357165319188,True,Retained,,,2,Baseline
+incident_type,0.015246904745972324,True,Retained,,,2,Baseline
+collision_type,0.015061851731220072,True,Retained,,,2,Baseline
+injury_claim,0.013468044471431906,True,Retained,,,2,Baseline
+insured_occupation,0.010317432552237937,False,Excluded by configuration,,,2,Baseline
+age,0.008706573310903964,False,Excluded by configuration,,,2,Baseline
+incident_state,0.008204559468428504,False,Excluded by configuration,,,2,Baseline
+auto_make,0.008008447572613472,False,Excluded by configuration,,,2,Baseline
+umbrella_limit,0.007093071364655859,True,Retained,,,2,Baseline
+policy_annual_premium,0.006490461688684501,False,Outside the MI shortlist,,,2,Baseline
+witnesses,0.005171475870540815,False,Outside the MI shortlist,,,2,Baseline
+incident_city,0.005127909461169658,False,Excluded by configuration,,,2,Baseline
+property_damage,0.004577809974191632,False,Outside the MI shortlist,,,2,Baseline
+policy_csl,0.0027322363367599245,False,Outside the MI shortlist,,,2,Baseline
+number_of_vehicles_involved,0.0027131772137067717,False,Outside the MI shortlist,,,2,Baseline
+insured_relationship,0.0026560324462262946,False,Excluded by configuration,,,2,Baseline
+bodily_injuries,0.002218558635211698,False,Outside the MI shortlist,,,2,Baseline
+insured_education_level,0.0020345473861907715,False,Excluded by configuration,,,2,Baseline
+police_report_available,0.0008256700348424073,False,Outside the MI shortlist,,,2,Baseline
+policy_deductable,0.0004902027817728638,False,Outside the MI shortlist,,,2,Baseline
+policy_state,1.2497244889331238e-05,False,Excluded by configuration,,,2,Baseline
+months_as_customer,0.0,False,Outside the MI shortlist,,,2,Baseline
+capital-loss,0.0,False,Excluded by configuration,,,2,Baseline
+incident_severity,0.112527062240191,True,Retained,,,2,Pearson + refill
+insured_hobbies,0.10409102789264896,False,Excluded by configuration,,,2,Pearson + refill
+auto_model,0.03428023334244867,False,Excluded by configuration,,,2,Pearson + refill
+property_claim,0.026625922392091717,True,Retained,,,2,Pearson + refill
+total_claim_amount,0.0264018268423718,False,Numerical Pearson redundancy,property_claim,0.8136553578064706,2,Pearson + refill
+incident_hour_of_the_day,0.02104962307804699,True,Retained,,,2,Pearson + refill
+capital-gains,0.018722719719989733,False,Excluded by configuration,,,2,Pearson + refill
+authorities_contacted,0.018104725263602482,True,Retained,,,2,Pearson + refill
+vehicle_claim,0.017130357165319188,True,Retained,,,2,Pearson + refill
+incident_type,0.015246904745972324,True,Retained,,,2,Pearson + refill
+collision_type,0.015061851731220072,True,Retained,,,2,Pearson + refill
+injury_claim,0.013468044471431906,True,Retained,,,2,Pearson + refill
+insured_occupation,0.010317432552237937,False,Excluded by configuration,,,2,Pearson + refill
+age,0.008706573310903964,False,Excluded by configuration,,,2,Pearson + refill
+incident_state,0.008204559468428504,False,Excluded by configuration,,,2,Pearson + refill
+auto_make,0.008008447572613472,False,Excluded by configuration,,,2,Pearson + refill
+umbrella_limit,0.007093071364655859,True,Retained,,,2,Pearson + refill
+policy_annual_premium,0.006490461688684501,True,Retained,,,2,Pearson + refill
+witnesses,0.005171475870540815,False,Outside the MI shortlist,,,2,Pearson + refill
+incident_city,0.005127909461169658,False,Excluded by configuration,,,2,Pearson + refill
+property_damage,0.004577809974191632,False,Outside the MI shortlist,,,2,Pearson + refill
+policy_csl,0.0027322363367599245,False,Outside the MI shortlist,,,2,Pearson + refill
+number_of_vehicles_involved,0.0027131772137067717,False,Outside the MI shortlist,,,2,Pearson + refill
+insured_relationship,0.0026560324462262946,False,Excluded by configuration,,,2,Pearson + refill
+bodily_injuries,0.002218558635211698,False,Outside the MI shortlist,,,2,Pearson + refill
+insured_education_level,0.0020345473861907715,False,Excluded by configuration,,,2,Pearson + refill
+police_report_available,0.0008256700348424073,False,Outside the MI shortlist,,,2,Pearson + refill
+policy_deductable,0.0004902027817728638,False,Outside the MI shortlist,,,2,Pearson + refill
+policy_state,1.2497244889331238e-05,False,Excluded by configuration,,,2,Pearson + refill
+months_as_customer,0.0,False,Outside the MI shortlist,,,2,Pearson + refill
+capital-loss,0.0,False,Excluded by configuration,,,2,Pearson + refill
+incident_severity,0.112527062240191,True,Retained,,,2,Categorical NMI
+insured_hobbies,0.10409102789264896,False,Excluded by configuration,,,2,Categorical NMI
+auto_model,0.03428023334244867,False,Excluded by configuration,,,2,Categorical NMI
+property_claim,0.026625922392091717,True,Retained,,,2,Categorical NMI
+total_claim_amount,0.0264018268423718,False,Numerical Pearson redundancy,property_claim,0.8136553578064706,2,Categorical NMI
+incident_hour_of_the_day,0.02104962307804699,True,Retained,,,2,Categorical NMI
+capital-gains,0.018722719719989733,False,Excluded by configuration,,,2,Categorical NMI
+authorities_contacted,0.018104725263602482,True,Retained,,,2,Categorical NMI
+vehicle_claim,0.017130357165319188,True,Retained,,,2,Categorical NMI
+incident_type,0.015246904745972324,True,Retained,,,2,Categorical NMI
+collision_type,0.015061851731220072,True,Retained,,,2,Categorical NMI
+injury_claim,0.013468044471431906,True,Retained,,,2,Categorical NMI
+insured_occupation,0.010317432552237937,False,Excluded by configuration,,,2,Categorical NMI
+age,0.008706573310903964,False,Excluded by configuration,,,2,Categorical NMI
+incident_state,0.008204559468428504,False,Excluded by configuration,,,2,Categorical NMI
+auto_make,0.008008447572613472,False,Excluded by configuration,,,2,Categorical NMI
+umbrella_limit,0.007093071364655859,True,Retained,,,2,Categorical NMI
+policy_annual_premium,0.006490461688684501,True,Retained,,,2,Categorical NMI
+witnesses,0.005171475870540815,False,Outside the MI shortlist,,,2,Categorical NMI
+incident_city,0.005127909461169658,False,Excluded by configuration,,,2,Categorical NMI
+property_damage,0.004577809974191632,False,Outside the MI shortlist,,,2,Categorical NMI
+policy_csl,0.0027322363367599245,False,Outside the MI shortlist,,,2,Categorical NMI
+number_of_vehicles_involved,0.0027131772137067717,False,Outside the MI shortlist,,,2,Categorical NMI
+insured_relationship,0.0026560324462262946,False,Excluded by configuration,,,2,Categorical NMI
+bodily_injuries,0.002218558635211698,False,Outside the MI shortlist,,,2,Categorical NMI
+insured_education_level,0.0020345473861907715,False,Excluded by configuration,,,2,Categorical NMI
+police_report_available,0.0008256700348424073,False,Outside the MI shortlist,,,2,Categorical NMI
+policy_deductable,0.0004902027817728638,False,Outside the MI shortlist,,,2,Categorical NMI
+policy_state,1.2497244889331238e-05,False,Excluded by configuration,,,2,Categorical NMI
+months_as_customer,0.0,False,Outside the MI shortlist,,,2,Categorical NMI
+capital-loss,0.0,False,Excluded by configuration,,,2,Categorical NMI
+incident_severity,0.112527062240191,True,Retained,,,2,Tuned singles
+insured_hobbies,0.10409102789264896,False,Excluded by configuration,,,2,Tuned singles
+auto_model,0.03428023334244867,False,Excluded by configuration,,,2,Tuned singles
+property_claim,0.026625922392091717,True,Retained,,,2,Tuned singles
+total_claim_amount,0.0264018268423718,False,Numerical Pearson redundancy,property_claim,0.8136553578064706,2,Tuned singles
+incident_hour_of_the_day,0.02104962307804699,True,Retained,,,2,Tuned singles
+capital-gains,0.018722719719989733,False,Excluded by configuration,,,2,Tuned singles
+authorities_contacted,0.018104725263602482,True,Retained,,,2,Tuned singles
+vehicle_claim,0.017130357165319188,True,Retained,,,2,Tuned singles
+incident_type,0.015246904745972324,True,Retained,,,2,Tuned singles
+collision_type,0.015061851731220072,True,Retained,,,2,Tuned singles
+injury_claim,0.013468044471431906,True,Retained,,,2,Tuned singles
+insured_occupation,0.010317432552237937,False,Excluded by configuration,,,2,Tuned singles
+age,0.008706573310903964,False,Excluded by configuration,,,2,Tuned singles
+incident_state,0.008204559468428504,False,Excluded by configuration,,,2,Tuned singles
+auto_make,0.008008447572613472,False,Excluded by configuration,,,2,Tuned singles
+umbrella_limit,0.007093071364655859,True,Retained,,,2,Tuned singles
+policy_annual_premium,0.006490461688684501,True,Retained,,,2,Tuned singles
+witnesses,0.005171475870540815,False,Outside the MI shortlist,,,2,Tuned singles
+incident_city,0.005127909461169658,False,Excluded by configuration,,,2,Tuned singles
+property_damage,0.004577809974191632,False,Outside the MI shortlist,,,2,Tuned singles
+policy_csl,0.0027322363367599245,False,Outside the MI shortlist,,,2,Tuned singles
+number_of_vehicles_involved,0.0027131772137067717,False,Outside the MI shortlist,,,2,Tuned singles
+insured_relationship,0.0026560324462262946,False,Excluded by configuration,,,2,Tuned singles
+bodily_injuries,0.002218558635211698,False,Outside the MI shortlist,,,2,Tuned singles
+insured_education_level,0.0020345473861907715,False,Excluded by configuration,,,2,Tuned singles
+police_report_available,0.0008256700348424073,False,Outside the MI shortlist,,,2,Tuned singles
+policy_deductable,0.0004902027817728638,False,Outside the MI shortlist,,,2,Tuned singles
+policy_state,1.2497244889331238e-05,False,Excluded by configuration,,,2,Tuned singles
+months_as_customer,0.0,False,Outside the MI shortlist,,,2,Tuned singles
+capital-loss,0.0,False,Excluded by configuration,,,2,Tuned singles
+incident_severity,0.112527062240191,True,Retained,,,2,Conditional interactions
+insured_hobbies,0.10409102789264896,False,Excluded by configuration,,,2,Conditional interactions
+auto_model,0.03428023334244867,False,Excluded by configuration,,,2,Conditional interactions
+property_claim,0.026625922392091717,True,Retained,,,2,Conditional interactions
+total_claim_amount,0.0264018268423718,False,Numerical Pearson redundancy,property_claim,0.8136553578064706,2,Conditional interactions
+incident_hour_of_the_day,0.02104962307804699,True,Retained,,,2,Conditional interactions
+capital-gains,0.018722719719989733,False,Excluded by configuration,,,2,Conditional interactions
+authorities_contacted,0.018104725263602482,True,Retained,,,2,Conditional interactions
+vehicle_claim,0.017130357165319188,True,Retained,,,2,Conditional interactions
+incident_type,0.015246904745972324,True,Retained,,,2,Conditional interactions
+collision_type,0.015061851731220072,True,Retained,,,2,Conditional interactions
+injury_claim,0.013468044471431906,True,Retained,,,2,Conditional interactions
+insured_occupation,0.010317432552237937,False,Excluded by configuration,,,2,Conditional interactions
+age,0.008706573310903964,False,Excluded by configuration,,,2,Conditional interactions
+incident_state,0.008204559468428504,False,Excluded by configuration,,,2,Conditional interactions
+auto_make,0.008008447572613472,False,Excluded by configuration,,,2,Conditional interactions
+umbrella_limit,0.007093071364655859,True,Retained,,,2,Conditional interactions
+policy_annual_premium,0.006490461688684501,True,Retained,,,2,Conditional interactions
+witnesses,0.005171475870540815,False,Outside the MI shortlist,,,2,Conditional interactions
+incident_city,0.005127909461169658,False,Excluded by configuration,,,2,Conditional interactions
+property_damage,0.004577809974191632,False,Outside the MI shortlist,,,2,Conditional interactions
+policy_csl,0.0027322363367599245,False,Outside the MI shortlist,,,2,Conditional interactions
+number_of_vehicles_involved,0.0027131772137067717,False,Outside the MI shortlist,,,2,Conditional interactions
+insured_relationship,0.0026560324462262946,False,Excluded by configuration,,,2,Conditional interactions
+bodily_injuries,0.002218558635211698,False,Outside the MI shortlist,,,2,Conditional interactions
+insured_education_level,0.0020345473861907715,False,Excluded by configuration,,,2,Conditional interactions
+police_report_available,0.0008256700348424073,False,Outside the MI shortlist,,,2,Conditional interactions
+policy_deductable,0.0004902027817728638,False,Outside the MI shortlist,,,2,Conditional interactions
+policy_state,1.2497244889331238e-05,False,Excluded by configuration,,,2,Conditional interactions
+months_as_customer,0.0,False,Outside the MI shortlist,,,2,Conditional interactions
+capital-loss,0.0,False,Excluded by configuration,,,2,Conditional interactions
+incident_severity,0.108912781362269,True,Retained,,,3,Baseline
+insured_hobbies,0.09809926204255501,False,Excluded by configuration,,,3,Baseline
+property_claim,0.03898763749669931,True,Retained,,,3,Baseline
+auto_model,0.033777235944917945,False,Excluded by configuration,,,3,Baseline
+incident_hour_of_the_day,0.021407103454765986,True,Retained,,,3,Baseline
+incident_state,0.016440914812929322,False,Excluded by configuration,,,3,Baseline
+incident_type,0.015065468037263975,True,Retained,,,3,Baseline
+insured_occupation,0.014068572332737152,False,Excluded by configuration,,,3,Baseline
+collision_type,0.01373042600910876,True,Retained,,,3,Baseline
+authorities_contacted,0.011636559288051393,True,Retained,,,3,Baseline
+umbrella_limit,0.009479533218654492,True,Retained,,,3,Baseline
+injury_claim,0.00905322323535196,True,Retained,,,3,Baseline
+auto_make,0.00874006642681529,False,Excluded by configuration,,,3,Baseline
+total_claim_amount,0.0049574712776270236,False,Numerical Pearson redundancy,property_claim,0.81711136654248,3,Baseline
+property_damage,0.003757617128786278,True,Retained,,,3,Baseline
+witnesses,0.003705872146694711,False,Outside the MI shortlist,,,3,Baseline
+insured_relationship,0.0034687769886878883,False,Excluded by configuration,,,3,Baseline
+incident_city,0.0027774038829056907,False,Excluded by configuration,,,3,Baseline
+bodily_injuries,0.002353110217858334,False,Outside the MI shortlist,,,3,Baseline
+police_report_available,0.0019367500814966299,False,Outside the MI shortlist,,,3,Baseline
+insured_education_level,0.0017937597392397864,False,Excluded by configuration,,,3,Baseline
+policy_state,0.0010479116313016068,False,Excluded by configuration,,,3,Baseline
+policy_deductable,0.0010231022121290068,False,Outside the MI shortlist,,,3,Baseline
+number_of_vehicles_involved,0.0007790164652621973,False,Outside the MI shortlist,,,3,Baseline
+policy_csl,0.00032939585789851233,False,Outside the MI shortlist,,,3,Baseline
+months_as_customer,0.0,False,Outside the MI shortlist,,,3,Baseline
+age,0.0,False,Excluded by configuration,,,3,Baseline
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,3,Baseline
+capital-gains,0.0,False,Excluded by configuration,,,3,Baseline
+capital-loss,0.0,False,Excluded by configuration,,,3,Baseline
+vehicle_claim,0.0,False,Outside the MI shortlist,,,3,Baseline
+incident_severity,0.108912781362269,True,Retained,,,3,Pearson + refill
+insured_hobbies,0.09809926204255501,False,Excluded by configuration,,,3,Pearson + refill
+property_claim,0.03898763749669931,True,Retained,,,3,Pearson + refill
+auto_model,0.033777235944917945,False,Excluded by configuration,,,3,Pearson + refill
+incident_hour_of_the_day,0.021407103454765986,True,Retained,,,3,Pearson + refill
+incident_state,0.016440914812929322,False,Excluded by configuration,,,3,Pearson + refill
+incident_type,0.015065468037263975,True,Retained,,,3,Pearson + refill
+insured_occupation,0.014068572332737152,False,Excluded by configuration,,,3,Pearson + refill
+collision_type,0.01373042600910876,True,Retained,,,3,Pearson + refill
+authorities_contacted,0.011636559288051393,True,Retained,,,3,Pearson + refill
+umbrella_limit,0.009479533218654492,True,Retained,,,3,Pearson + refill
+injury_claim,0.00905322323535196,True,Retained,,,3,Pearson + refill
+auto_make,0.00874006642681529,False,Excluded by configuration,,,3,Pearson + refill
+total_claim_amount,0.0049574712776270236,False,Numerical Pearson redundancy,property_claim,0.81711136654248,3,Pearson + refill
+property_damage,0.003757617128786278,True,Retained,,,3,Pearson + refill
+witnesses,0.003705872146694711,True,Retained,,,3,Pearson + refill
+insured_relationship,0.0034687769886878883,False,Excluded by configuration,,,3,Pearson + refill
+incident_city,0.0027774038829056907,False,Excluded by configuration,,,3,Pearson + refill
+bodily_injuries,0.002353110217858334,False,Outside the MI shortlist,,,3,Pearson + refill
+police_report_available,0.0019367500814966299,False,Outside the MI shortlist,,,3,Pearson + refill
+insured_education_level,0.0017937597392397864,False,Excluded by configuration,,,3,Pearson + refill
+policy_state,0.0010479116313016068,False,Excluded by configuration,,,3,Pearson + refill
+policy_deductable,0.0010231022121290068,False,Outside the MI shortlist,,,3,Pearson + refill
+number_of_vehicles_involved,0.0007790164652621973,False,Outside the MI shortlist,,,3,Pearson + refill
+policy_csl,0.00032939585789851233,False,Outside the MI shortlist,,,3,Pearson + refill
+months_as_customer,0.0,False,Outside the MI shortlist,,,3,Pearson + refill
+age,0.0,False,Excluded by configuration,,,3,Pearson + refill
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,3,Pearson + refill
+capital-gains,0.0,False,Excluded by configuration,,,3,Pearson + refill
+capital-loss,0.0,False,Excluded by configuration,,,3,Pearson + refill
+vehicle_claim,0.0,False,Outside the MI shortlist,,,3,Pearson + refill
+incident_severity,0.108912781362269,True,Retained,,,3,Categorical NMI
+insured_hobbies,0.09809926204255501,False,Excluded by configuration,,,3,Categorical NMI
+property_claim,0.03898763749669931,True,Retained,,,3,Categorical NMI
+auto_model,0.033777235944917945,False,Excluded by configuration,,,3,Categorical NMI
+incident_hour_of_the_day,0.021407103454765986,True,Retained,,,3,Categorical NMI
+incident_state,0.016440914812929322,False,Excluded by configuration,,,3,Categorical NMI
+incident_type,0.015065468037263975,True,Retained,,,3,Categorical NMI
+insured_occupation,0.014068572332737152,False,Excluded by configuration,,,3,Categorical NMI
+collision_type,0.01373042600910876,True,Retained,,,3,Categorical NMI
+authorities_contacted,0.011636559288051393,True,Retained,,,3,Categorical NMI
+umbrella_limit,0.009479533218654492,True,Retained,,,3,Categorical NMI
+injury_claim,0.00905322323535196,True,Retained,,,3,Categorical NMI
+auto_make,0.00874006642681529,False,Excluded by configuration,,,3,Categorical NMI
+total_claim_amount,0.0049574712776270236,False,Numerical Pearson redundancy,property_claim,0.81711136654248,3,Categorical NMI
+property_damage,0.003757617128786278,True,Retained,,,3,Categorical NMI
+witnesses,0.003705872146694711,True,Retained,,,3,Categorical NMI
+insured_relationship,0.0034687769886878883,False,Excluded by configuration,,,3,Categorical NMI
+incident_city,0.0027774038829056907,False,Excluded by configuration,,,3,Categorical NMI
+bodily_injuries,0.002353110217858334,False,Outside the MI shortlist,,,3,Categorical NMI
+police_report_available,0.0019367500814966299,False,Outside the MI shortlist,,,3,Categorical NMI
+insured_education_level,0.0017937597392397864,False,Excluded by configuration,,,3,Categorical NMI
+policy_state,0.0010479116313016068,False,Excluded by configuration,,,3,Categorical NMI
+policy_deductable,0.0010231022121290068,False,Outside the MI shortlist,,,3,Categorical NMI
+number_of_vehicles_involved,0.0007790164652621973,False,Outside the MI shortlist,,,3,Categorical NMI
+policy_csl,0.00032939585789851233,False,Outside the MI shortlist,,,3,Categorical NMI
+months_as_customer,0.0,False,Outside the MI shortlist,,,3,Categorical NMI
+age,0.0,False,Excluded by configuration,,,3,Categorical NMI
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,3,Categorical NMI
+capital-gains,0.0,False,Excluded by configuration,,,3,Categorical NMI
+capital-loss,0.0,False,Excluded by configuration,,,3,Categorical NMI
+vehicle_claim,0.0,False,Outside the MI shortlist,,,3,Categorical NMI
+incident_severity,0.108912781362269,True,Retained,,,3,Tuned singles
+insured_hobbies,0.09809926204255501,False,Excluded by configuration,,,3,Tuned singles
+property_claim,0.03898763749669931,True,Retained,,,3,Tuned singles
+auto_model,0.033777235944917945,False,Excluded by configuration,,,3,Tuned singles
+incident_hour_of_the_day,0.021407103454765986,True,Retained,,,3,Tuned singles
+incident_state,0.016440914812929322,False,Excluded by configuration,,,3,Tuned singles
+incident_type,0.015065468037263975,True,Retained,,,3,Tuned singles
+insured_occupation,0.014068572332737152,False,Excluded by configuration,,,3,Tuned singles
+collision_type,0.01373042600910876,False,Outside the MI shortlist,,,3,Tuned singles
+authorities_contacted,0.011636559288051393,False,Outside the MI shortlist,,,3,Tuned singles
+umbrella_limit,0.009479533218654492,False,Outside the MI shortlist,,,3,Tuned singles
+injury_claim,0.00905322323535196,False,Outside the MI shortlist,,,3,Tuned singles
+auto_make,0.00874006642681529,False,Excluded by configuration,,,3,Tuned singles
+total_claim_amount,0.0049574712776270236,False,Outside the MI shortlist,,,3,Tuned singles
+property_damage,0.003757617128786278,False,Outside the MI shortlist,,,3,Tuned singles
+witnesses,0.003705872146694711,False,Outside the MI shortlist,,,3,Tuned singles
+insured_relationship,0.0034687769886878883,False,Excluded by configuration,,,3,Tuned singles
+incident_city,0.0027774038829056907,False,Excluded by configuration,,,3,Tuned singles
+bodily_injuries,0.002353110217858334,False,Outside the MI shortlist,,,3,Tuned singles
+police_report_available,0.0019367500814966299,False,Outside the MI shortlist,,,3,Tuned singles
+insured_education_level,0.0017937597392397864,False,Excluded by configuration,,,3,Tuned singles
+policy_state,0.0010479116313016068,False,Excluded by configuration,,,3,Tuned singles
+policy_deductable,0.0010231022121290068,False,Outside the MI shortlist,,,3,Tuned singles
+number_of_vehicles_involved,0.0007790164652621973,False,Outside the MI shortlist,,,3,Tuned singles
+policy_csl,0.00032939585789851233,False,Outside the MI shortlist,,,3,Tuned singles
+months_as_customer,0.0,False,Outside the MI shortlist,,,3,Tuned singles
+age,0.0,False,Excluded by configuration,,,3,Tuned singles
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,3,Tuned singles
+capital-gains,0.0,False,Excluded by configuration,,,3,Tuned singles
+capital-loss,0.0,False,Excluded by configuration,,,3,Tuned singles
+vehicle_claim,0.0,False,Outside the MI shortlist,,,3,Tuned singles
+incident_severity,0.108912781362269,True,Retained,,,3,Conditional interactions
+insured_hobbies,0.09809926204255501,False,Excluded by configuration,,,3,Conditional interactions
+property_claim,0.03898763749669931,True,Retained,,,3,Conditional interactions
+auto_model,0.033777235944917945,False,Excluded by configuration,,,3,Conditional interactions
+incident_hour_of_the_day,0.021407103454765986,True,Retained,,,3,Conditional interactions
+incident_state,0.016440914812929322,False,Excluded by configuration,,,3,Conditional interactions
+incident_type,0.015065468037263975,True,Retained,,,3,Conditional interactions
+insured_occupation,0.014068572332737152,False,Excluded by configuration,,,3,Conditional interactions
+collision_type,0.01373042600910876,False,Outside the MI shortlist,,,3,Conditional interactions
+authorities_contacted,0.011636559288051393,False,Outside the MI shortlist,,,3,Conditional interactions
+umbrella_limit,0.009479533218654492,False,Outside the MI shortlist,,,3,Conditional interactions
+injury_claim,0.00905322323535196,False,Outside the MI shortlist,,,3,Conditional interactions
+auto_make,0.00874006642681529,False,Excluded by configuration,,,3,Conditional interactions
+total_claim_amount,0.0049574712776270236,False,Outside the MI shortlist,,,3,Conditional interactions
+property_damage,0.003757617128786278,False,Outside the MI shortlist,,,3,Conditional interactions
+witnesses,0.003705872146694711,False,Outside the MI shortlist,,,3,Conditional interactions
+insured_relationship,0.0034687769886878883,False,Excluded by configuration,,,3,Conditional interactions
+incident_city,0.0027774038829056907,False,Excluded by configuration,,,3,Conditional interactions
+bodily_injuries,0.002353110217858334,False,Outside the MI shortlist,,,3,Conditional interactions
+police_report_available,0.0019367500814966299,False,Outside the MI shortlist,,,3,Conditional interactions
+insured_education_level,0.0017937597392397864,False,Excluded by configuration,,,3,Conditional interactions
+policy_state,0.0010479116313016068,False,Excluded by configuration,,,3,Conditional interactions
+policy_deductable,0.0010231022121290068,False,Outside the MI shortlist,,,3,Conditional interactions
+number_of_vehicles_involved,0.0007790164652621973,False,Outside the MI shortlist,,,3,Conditional interactions
+policy_csl,0.00032939585789851233,False,Outside the MI shortlist,,,3,Conditional interactions
+months_as_customer,0.0,False,Outside the MI shortlist,,,3,Conditional interactions
+age,0.0,False,Excluded by configuration,,,3,Conditional interactions
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,3,Conditional interactions
+capital-gains,0.0,False,Excluded by configuration,,,3,Conditional interactions
+capital-loss,0.0,False,Excluded by configuration,,,3,Conditional interactions
+vehicle_claim,0.0,False,Outside the MI shortlist,,,3,Conditional interactions
+incident_severity,0.13089009587032016,True,Retained,,,4,Baseline
+insured_hobbies,0.09646674091221813,False,Excluded by configuration,,,4,Baseline
+capital-gains,0.050734250231469824,False,Excluded by configuration,,,4,Baseline
+auto_model,0.03751400703391503,False,Excluded by configuration,,,4,Baseline
+property_claim,0.03415596443275781,True,Retained,,,4,Baseline
+vehicle_claim,0.02550044755388048,True,Retained,,,4,Baseline
+age,0.02228450400130244,False,Excluded by configuration,,,4,Baseline
+incident_hour_of_the_day,0.020964032203344526,True,Retained,,,4,Baseline
+authorities_contacted,0.019431871706853517,True,Retained,,,4,Baseline
+incident_type,0.018338537125011954,True,Retained,,,4,Baseline
+collision_type,0.017985683984298124,True,Retained,,,4,Baseline
+incident_state,0.0164515263997482,False,Excluded by configuration,,,4,Baseline
+total_claim_amount,0.011327888919204776,False,Numerical Pearson redundancy,property_claim,0.8176017016657817,4,Baseline
+months_as_customer,0.011193000097914574,True,Retained,,,4,Baseline
+auto_make,0.008945638556014691,False,Excluded by configuration,,,4,Baseline
+insured_occupation,0.008858731356539959,False,Excluded by configuration,,,4,Baseline
+injury_claim,0.007733075871076522,True,Retained,,,4,Baseline
+umbrella_limit,0.00700616321375693,False,Outside the MI shortlist,,,4,Baseline
+witnesses,0.005170022806222807,False,Outside the MI shortlist,,,4,Baseline
+property_damage,0.0046009440058432105,False,Outside the MI shortlist,,,4,Baseline
+insured_relationship,0.003460761698622014,False,Excluded by configuration,,,4,Baseline
+bodily_injuries,0.002745651948910466,False,Outside the MI shortlist,,,4,Baseline
+incident_city,0.001608678520725229,False,Excluded by configuration,,,4,Baseline
+policy_csl,0.0012532086548686372,False,Outside the MI shortlist,,,4,Baseline
+number_of_vehicles_involved,0.0010231616919425882,False,Outside the MI shortlist,,,4,Baseline
+policy_deductable,0.00042994667739840176,False,Outside the MI shortlist,,,4,Baseline
+police_report_available,0.00039674226781713506,False,Outside the MI shortlist,,,4,Baseline
+policy_state,0.000325120899722392,False,Excluded by configuration,,,4,Baseline
+insured_education_level,0.00028844445491076065,False,Excluded by configuration,,,4,Baseline
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,4,Baseline
+capital-loss,0.0,False,Excluded by configuration,,,4,Baseline
+incident_severity,0.13089009587032016,True,Retained,,,4,Pearson + refill
+insured_hobbies,0.09646674091221813,False,Excluded by configuration,,,4,Pearson + refill
+capital-gains,0.050734250231469824,False,Excluded by configuration,,,4,Pearson + refill
+auto_model,0.03751400703391503,False,Excluded by configuration,,,4,Pearson + refill
+property_claim,0.03415596443275781,True,Retained,,,4,Pearson + refill
+vehicle_claim,0.02550044755388048,True,Retained,,,4,Pearson + refill
+age,0.02228450400130244,False,Excluded by configuration,,,4,Pearson + refill
+incident_hour_of_the_day,0.020964032203344526,True,Retained,,,4,Pearson + refill
+authorities_contacted,0.019431871706853517,True,Retained,,,4,Pearson + refill
+incident_type,0.018338537125011954,True,Retained,,,4,Pearson + refill
+collision_type,0.017985683984298124,True,Retained,,,4,Pearson + refill
+incident_state,0.0164515263997482,False,Excluded by configuration,,,4,Pearson + refill
+total_claim_amount,0.011327888919204776,False,Numerical Pearson redundancy,property_claim,0.8176017016657817,4,Pearson + refill
+months_as_customer,0.011193000097914574,True,Retained,,,4,Pearson + refill
+auto_make,0.008945638556014691,False,Excluded by configuration,,,4,Pearson + refill
+insured_occupation,0.008858731356539959,False,Excluded by configuration,,,4,Pearson + refill
+injury_claim,0.007733075871076522,True,Retained,,,4,Pearson + refill
+umbrella_limit,0.00700616321375693,True,Retained,,,4,Pearson + refill
+witnesses,0.005170022806222807,False,Outside the MI shortlist,,,4,Pearson + refill
+property_damage,0.0046009440058432105,False,Outside the MI shortlist,,,4,Pearson + refill
+insured_relationship,0.003460761698622014,False,Excluded by configuration,,,4,Pearson + refill
+bodily_injuries,0.002745651948910466,False,Outside the MI shortlist,,,4,Pearson + refill
+incident_city,0.001608678520725229,False,Excluded by configuration,,,4,Pearson + refill
+policy_csl,0.0012532086548686372,False,Outside the MI shortlist,,,4,Pearson + refill
+number_of_vehicles_involved,0.0010231616919425882,False,Outside the MI shortlist,,,4,Pearson + refill
+policy_deductable,0.00042994667739840176,False,Outside the MI shortlist,,,4,Pearson + refill
+police_report_available,0.00039674226781713506,False,Outside the MI shortlist,,,4,Pearson + refill
+policy_state,0.000325120899722392,False,Excluded by configuration,,,4,Pearson + refill
+insured_education_level,0.00028844445491076065,False,Excluded by configuration,,,4,Pearson + refill
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,4,Pearson + refill
+capital-loss,0.0,False,Excluded by configuration,,,4,Pearson + refill
+incident_severity,0.13089009587032016,True,Retained,,,4,Categorical NMI
+insured_hobbies,0.09646674091221813,False,Excluded by configuration,,,4,Categorical NMI
+capital-gains,0.050734250231469824,False,Excluded by configuration,,,4,Categorical NMI
+auto_model,0.03751400703391503,False,Excluded by configuration,,,4,Categorical NMI
+property_claim,0.03415596443275781,True,Retained,,,4,Categorical NMI
+vehicle_claim,0.02550044755388048,True,Retained,,,4,Categorical NMI
+age,0.02228450400130244,False,Excluded by configuration,,,4,Categorical NMI
+incident_hour_of_the_day,0.020964032203344526,True,Retained,,,4,Categorical NMI
+authorities_contacted,0.019431871706853517,True,Retained,,,4,Categorical NMI
+incident_type,0.018338537125011954,True,Retained,,,4,Categorical NMI
+collision_type,0.017985683984298124,True,Retained,,,4,Categorical NMI
+incident_state,0.0164515263997482,False,Excluded by configuration,,,4,Categorical NMI
+total_claim_amount,0.011327888919204776,False,Numerical Pearson redundancy,property_claim,0.8176017016657817,4,Categorical NMI
+months_as_customer,0.011193000097914574,True,Retained,,,4,Categorical NMI
+auto_make,0.008945638556014691,False,Excluded by configuration,,,4,Categorical NMI
+insured_occupation,0.008858731356539959,False,Excluded by configuration,,,4,Categorical NMI
+injury_claim,0.007733075871076522,True,Retained,,,4,Categorical NMI
+umbrella_limit,0.00700616321375693,True,Retained,,,4,Categorical NMI
+witnesses,0.005170022806222807,False,Outside the MI shortlist,,,4,Categorical NMI
+property_damage,0.0046009440058432105,False,Outside the MI shortlist,,,4,Categorical NMI
+insured_relationship,0.003460761698622014,False,Excluded by configuration,,,4,Categorical NMI
+bodily_injuries,0.002745651948910466,False,Outside the MI shortlist,,,4,Categorical NMI
+incident_city,0.001608678520725229,False,Excluded by configuration,,,4,Categorical NMI
+policy_csl,0.0012532086548686372,False,Outside the MI shortlist,,,4,Categorical NMI
+number_of_vehicles_involved,0.0010231616919425882,False,Outside the MI shortlist,,,4,Categorical NMI
+policy_deductable,0.00042994667739840176,False,Outside the MI shortlist,,,4,Categorical NMI
+police_report_available,0.00039674226781713506,False,Outside the MI shortlist,,,4,Categorical NMI
+policy_state,0.000325120899722392,False,Excluded by configuration,,,4,Categorical NMI
+insured_education_level,0.00028844445491076065,False,Excluded by configuration,,,4,Categorical NMI
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,4,Categorical NMI
+capital-loss,0.0,False,Excluded by configuration,,,4,Categorical NMI
+incident_severity,0.13089009587032016,True,Retained,,,4,Tuned singles
+insured_hobbies,0.09646674091221813,False,Excluded by configuration,,,4,Tuned singles
+capital-gains,0.050734250231469824,False,Excluded by configuration,,,4,Tuned singles
+auto_model,0.03751400703391503,False,Excluded by configuration,,,4,Tuned singles
+property_claim,0.03415596443275781,True,Retained,,,4,Tuned singles
+vehicle_claim,0.02550044755388048,True,Retained,,,4,Tuned singles
+age,0.02228450400130244,False,Excluded by configuration,,,4,Tuned singles
+incident_hour_of_the_day,0.020964032203344526,True,Retained,,,4,Tuned singles
+authorities_contacted,0.019431871706853517,True,Retained,,,4,Tuned singles
+incident_type,0.018338537125011954,True,Retained,,,4,Tuned singles
+collision_type,0.017985683984298124,True,Retained,,,4,Tuned singles
+incident_state,0.0164515263997482,False,Excluded by configuration,,,4,Tuned singles
+total_claim_amount,0.011327888919204776,False,Numerical Pearson redundancy,property_claim,0.8176017016657817,4,Tuned singles
+months_as_customer,0.011193000097914574,True,Retained,,,4,Tuned singles
+auto_make,0.008945638556014691,False,Excluded by configuration,,,4,Tuned singles
+insured_occupation,0.008858731356539959,False,Excluded by configuration,,,4,Tuned singles
+injury_claim,0.007733075871076522,True,Retained,,,4,Tuned singles
+umbrella_limit,0.00700616321375693,True,Retained,,,4,Tuned singles
+witnesses,0.005170022806222807,True,Retained,,,4,Tuned singles
+property_damage,0.0046009440058432105,True,Retained,,,4,Tuned singles
+insured_relationship,0.003460761698622014,False,Excluded by configuration,,,4,Tuned singles
+bodily_injuries,0.002745651948910466,True,Retained,,,4,Tuned singles
+incident_city,0.001608678520725229,False,Excluded by configuration,,,4,Tuned singles
+policy_csl,0.0012532086548686372,True,Retained,,,4,Tuned singles
+number_of_vehicles_involved,0.0010231616919425882,True,Retained,,,4,Tuned singles
+policy_deductable,0.00042994667739840176,False,Outside the MI shortlist,,,4,Tuned singles
+police_report_available,0.00039674226781713506,False,Outside the MI shortlist,,,4,Tuned singles
+policy_state,0.000325120899722392,False,Excluded by configuration,,,4,Tuned singles
+insured_education_level,0.00028844445491076065,False,Excluded by configuration,,,4,Tuned singles
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,4,Tuned singles
+capital-loss,0.0,False,Excluded by configuration,,,4,Tuned singles
+incident_severity,0.13089009587032016,True,Retained,,,4,Conditional interactions
+insured_hobbies,0.09646674091221813,False,Excluded by configuration,,,4,Conditional interactions
+capital-gains,0.050734250231469824,False,Excluded by configuration,,,4,Conditional interactions
+auto_model,0.03751400703391503,False,Excluded by configuration,,,4,Conditional interactions
+property_claim,0.03415596443275781,True,Retained,,,4,Conditional interactions
+vehicle_claim,0.02550044755388048,True,Retained,,,4,Conditional interactions
+age,0.02228450400130244,False,Excluded by configuration,,,4,Conditional interactions
+incident_hour_of_the_day,0.020964032203344526,True,Retained,,,4,Conditional interactions
+authorities_contacted,0.019431871706853517,True,Retained,,,4,Conditional interactions
+incident_type,0.018338537125011954,True,Retained,,,4,Conditional interactions
+collision_type,0.017985683984298124,True,Retained,,,4,Conditional interactions
+incident_state,0.0164515263997482,False,Excluded by configuration,,,4,Conditional interactions
+total_claim_amount,0.011327888919204776,False,Numerical Pearson redundancy,property_claim,0.8176017016657817,4,Conditional interactions
+months_as_customer,0.011193000097914574,True,Retained,,,4,Conditional interactions
+auto_make,0.008945638556014691,False,Excluded by configuration,,,4,Conditional interactions
+insured_occupation,0.008858731356539959,False,Excluded by configuration,,,4,Conditional interactions
+injury_claim,0.007733075871076522,True,Retained,,,4,Conditional interactions
+umbrella_limit,0.00700616321375693,True,Retained,,,4,Conditional interactions
+witnesses,0.005170022806222807,True,Retained,,,4,Conditional interactions
+property_damage,0.0046009440058432105,True,Retained,,,4,Conditional interactions
+insured_relationship,0.003460761698622014,False,Excluded by configuration,,,4,Conditional interactions
+bodily_injuries,0.002745651948910466,True,Retained,,,4,Conditional interactions
+incident_city,0.001608678520725229,False,Excluded by configuration,,,4,Conditional interactions
+policy_csl,0.0012532086548686372,True,Retained,,,4,Conditional interactions
+number_of_vehicles_involved,0.0010231616919425882,True,Retained,,,4,Conditional interactions
+policy_deductable,0.00042994667739840176,False,Outside the MI shortlist,,,4,Conditional interactions
+police_report_available,0.00039674226781713506,False,Outside the MI shortlist,,,4,Conditional interactions
+policy_state,0.000325120899722392,False,Excluded by configuration,,,4,Conditional interactions
+insured_education_level,0.00028844445491076065,False,Excluded by configuration,,,4,Conditional interactions
+policy_annual_premium,0.0,False,Outside the MI shortlist,,,4,Conditional interactions
+capital-loss,0.0,False,Excluded by configuration,,,4,Conditional interactions
+incident_severity,0.12284743847068766,True,Retained,,,5,Baseline
+insured_hobbies,0.10006352952144469,False,Excluded by configuration,,,5,Baseline
+age,0.06409297158106297,False,Excluded by configuration,,,5,Baseline
+auto_model,0.046534510007013134,False,Excluded by configuration,,,5,Baseline
+total_claim_amount,0.02953603966176166,True,Retained,,,5,Baseline
+property_claim,0.028664216287384914,False,Numerical Pearson redundancy,total_claim_amount,0.8199207792271743,5,Baseline
+injury_claim,0.01896457627482695,False,Numerical Pearson redundancy,total_claim_amount,0.820625782998564,5,Baseline
+authorities_contacted,0.0187577078230946,True,Retained,,,5,Baseline
+incident_type,0.01861133489510649,True,Retained,,,5,Baseline
+collision_type,0.017778771665615707,True,Retained,,,5,Baseline
+vehicle_claim,0.01622131499870494,False,Numerical Pearson redundancy,total_claim_amount,0.9841042718721609,5,Baseline
+incident_hour_of_the_day,0.014790815182332384,True,Retained,,,5,Baseline
+auto_make,0.01426800132857084,False,Excluded by configuration,,,5,Baseline
+policy_annual_premium,0.013865356667002393,True,Retained,,,5,Baseline
+umbrella_limit,0.011463164030235319,False,Outside the MI shortlist,,,5,Baseline
+incident_state,0.010307284792319772,False,Excluded by configuration,,,5,Baseline
+insured_occupation,0.00987860462771728,False,Excluded by configuration,,,5,Baseline
+insured_relationship,0.006017393795598763,False,Excluded by configuration,,,5,Baseline
+property_damage,0.0058623380702375605,False,Outside the MI shortlist,,,5,Baseline
+witnesses,0.004137538013628234,False,Outside the MI shortlist,,,5,Baseline
+insured_education_level,0.003540964903576041,False,Excluded by configuration,,,5,Baseline
+incident_city,0.0014423352404028394,False,Excluded by configuration,,,5,Baseline
+bodily_injuries,0.001161577223214194,False,Outside the MI shortlist,,,5,Baseline
+number_of_vehicles_involved,0.0009589359979869129,False,Outside the MI shortlist,,,5,Baseline
+police_report_available,0.00047200830900412383,False,Outside the MI shortlist,,,5,Baseline
+policy_deductable,0.0004419641725572354,False,Outside the MI shortlist,,,5,Baseline
+policy_state,0.0002613679745291919,False,Excluded by configuration,,,5,Baseline
+policy_csl,0.0001441770248202523,False,Outside the MI shortlist,,,5,Baseline
+months_as_customer,0.0,False,Outside the MI shortlist,,,5,Baseline
+capital-gains,0.0,False,Excluded by configuration,,,5,Baseline
+capital-loss,0.0,False,Excluded by configuration,,,5,Baseline
+incident_severity,0.12284743847068766,True,Retained,,,5,Pearson + refill
+insured_hobbies,0.10006352952144469,False,Excluded by configuration,,,5,Pearson + refill
+age,0.06409297158106297,False,Excluded by configuration,,,5,Pearson + refill
+auto_model,0.046534510007013134,False,Excluded by configuration,,,5,Pearson + refill
+total_claim_amount,0.02953603966176166,True,Retained,,,5,Pearson + refill
+property_claim,0.028664216287384914,False,Numerical Pearson redundancy,total_claim_amount,0.8199207792271743,5,Pearson + refill
+injury_claim,0.01896457627482695,False,Numerical Pearson redundancy,total_claim_amount,0.820625782998564,5,Pearson + refill
+authorities_contacted,0.0187577078230946,True,Retained,,,5,Pearson + refill
+incident_type,0.01861133489510649,True,Retained,,,5,Pearson + refill
+collision_type,0.017778771665615707,True,Retained,,,5,Pearson + refill
+vehicle_claim,0.01622131499870494,False,Numerical Pearson redundancy,total_claim_amount,0.9841042718721609,5,Pearson + refill
+incident_hour_of_the_day,0.014790815182332384,True,Retained,,,5,Pearson + refill
+auto_make,0.01426800132857084,False,Excluded by configuration,,,5,Pearson + refill
+policy_annual_premium,0.013865356667002393,True,Retained,,,5,Pearson + refill
+umbrella_limit,0.011463164030235319,True,Retained,,,5,Pearson + refill
+incident_state,0.010307284792319772,False,Excluded by configuration,,,5,Pearson + refill
+insured_occupation,0.00987860462771728,False,Excluded by configuration,,,5,Pearson + refill
+insured_relationship,0.006017393795598763,False,Excluded by configuration,,,5,Pearson + refill
+property_damage,0.0058623380702375605,True,Retained,,,5,Pearson + refill
+witnesses,0.004137538013628234,True,Retained,,,5,Pearson + refill
+insured_education_level,0.003540964903576041,False,Excluded by configuration,,,5,Pearson + refill
+incident_city,0.0014423352404028394,False,Excluded by configuration,,,5,Pearson + refill
+bodily_injuries,0.001161577223214194,False,Outside the MI shortlist,,,5,Pearson + refill
+number_of_vehicles_involved,0.0009589359979869129,False,Outside the MI shortlist,,,5,Pearson + refill
+police_report_available,0.00047200830900412383,False,Outside the MI shortlist,,,5,Pearson + refill
+policy_deductable,0.0004419641725572354,False,Outside the MI shortlist,,,5,Pearson + refill
+policy_state,0.0002613679745291919,False,Excluded by configuration,,,5,Pearson + refill
+policy_csl,0.0001441770248202523,False,Outside the MI shortlist,,,5,Pearson + refill
+months_as_customer,0.0,False,Outside the MI shortlist,,,5,Pearson + refill
+capital-gains,0.0,False,Excluded by configuration,,,5,Pearson + refill
+capital-loss,0.0,False,Excluded by configuration,,,5,Pearson + refill
+incident_severity,0.12284743847068766,True,Retained,,,5,Categorical NMI
+insured_hobbies,0.10006352952144469,False,Excluded by configuration,,,5,Categorical NMI
+age,0.06409297158106297,False,Excluded by configuration,,,5,Categorical NMI
+auto_model,0.046534510007013134,False,Excluded by configuration,,,5,Categorical NMI
+total_claim_amount,0.02953603966176166,True,Retained,,,5,Categorical NMI
+property_claim,0.028664216287384914,False,Numerical Pearson redundancy,total_claim_amount,0.8199207792271743,5,Categorical NMI
+injury_claim,0.01896457627482695,False,Numerical Pearson redundancy,total_claim_amount,0.820625782998564,5,Categorical NMI
+authorities_contacted,0.0187577078230946,True,Retained,,,5,Categorical NMI
+incident_type,0.01861133489510649,True,Retained,,,5,Categorical NMI
+collision_type,0.017778771665615707,True,Retained,,,5,Categorical NMI
+vehicle_claim,0.01622131499870494,False,Numerical Pearson redundancy,total_claim_amount,0.9841042718721609,5,Categorical NMI
+incident_hour_of_the_day,0.014790815182332384,True,Retained,,,5,Categorical NMI
+auto_make,0.01426800132857084,False,Excluded by configuration,,,5,Categorical NMI
+policy_annual_premium,0.013865356667002393,True,Retained,,,5,Categorical NMI
+umbrella_limit,0.011463164030235319,True,Retained,,,5,Categorical NMI
+incident_state,0.010307284792319772,False,Excluded by configuration,,,5,Categorical NMI
+insured_occupation,0.00987860462771728,False,Excluded by configuration,,,5,Categorical NMI
+insured_relationship,0.006017393795598763,False,Excluded by configuration,,,5,Categorical NMI
+property_damage,0.0058623380702375605,True,Retained,,,5,Categorical NMI
+witnesses,0.004137538013628234,True,Retained,,,5,Categorical NMI
+insured_education_level,0.003540964903576041,False,Excluded by configuration,,,5,Categorical NMI
+incident_city,0.0014423352404028394,False,Excluded by configuration,,,5,Categorical NMI
+bodily_injuries,0.001161577223214194,False,Outside the MI shortlist,,,5,Categorical NMI
+number_of_vehicles_involved,0.0009589359979869129,False,Outside the MI shortlist,,,5,Categorical NMI
+police_report_available,0.00047200830900412383,False,Outside the MI shortlist,,,5,Categorical NMI
+policy_deductable,0.0004419641725572354,False,Outside the MI shortlist,,,5,Categorical NMI
+policy_state,0.0002613679745291919,False,Excluded by configuration,,,5,Categorical NMI
+policy_csl,0.0001441770248202523,False,Outside the MI shortlist,,,5,Categorical NMI
+months_as_customer,0.0,False,Outside the MI shortlist,,,5,Categorical NMI
+capital-gains,0.0,False,Excluded by configuration,,,5,Categorical NMI
+capital-loss,0.0,False,Excluded by configuration,,,5,Categorical NMI
+incident_severity,0.12284743847068766,True,Retained,,,5,Tuned singles
+insured_hobbies,0.10006352952144469,False,Excluded by configuration,,,5,Tuned singles
+age,0.06409297158106297,False,Excluded by configuration,,,5,Tuned singles
+auto_model,0.046534510007013134,False,Excluded by configuration,,,5,Tuned singles
+total_claim_amount,0.02953603966176166,True,Retained,,,5,Tuned singles
+property_claim,0.028664216287384914,False,Numerical Pearson redundancy,total_claim_amount,0.8199207792271743,5,Tuned singles
+injury_claim,0.01896457627482695,False,Numerical Pearson redundancy,total_claim_amount,0.820625782998564,5,Tuned singles
+authorities_contacted,0.0187577078230946,True,Retained,,,5,Tuned singles
+incident_type,0.01861133489510649,True,Retained,,,5,Tuned singles
+collision_type,0.017778771665615707,False,Outside the MI shortlist,,,5,Tuned singles
+vehicle_claim,0.01622131499870494,False,Outside the MI shortlist,,,5,Tuned singles
+incident_hour_of_the_day,0.014790815182332384,False,Outside the MI shortlist,,,5,Tuned singles
+auto_make,0.01426800132857084,False,Excluded by configuration,,,5,Tuned singles
+policy_annual_premium,0.013865356667002393,False,Outside the MI shortlist,,,5,Tuned singles
+umbrella_limit,0.011463164030235319,False,Outside the MI shortlist,,,5,Tuned singles
+incident_state,0.010307284792319772,False,Excluded by configuration,,,5,Tuned singles
+insured_occupation,0.00987860462771728,False,Excluded by configuration,,,5,Tuned singles
+insured_relationship,0.006017393795598763,False,Excluded by configuration,,,5,Tuned singles
+property_damage,0.0058623380702375605,False,Outside the MI shortlist,,,5,Tuned singles
+witnesses,0.004137538013628234,False,Outside the MI shortlist,,,5,Tuned singles
+insured_education_level,0.003540964903576041,False,Excluded by configuration,,,5,Tuned singles
+incident_city,0.0014423352404028394,False,Excluded by configuration,,,5,Tuned singles
+bodily_injuries,0.001161577223214194,False,Outside the MI shortlist,,,5,Tuned singles
+number_of_vehicles_involved,0.0009589359979869129,False,Outside the MI shortlist,,,5,Tuned singles
+police_report_available,0.00047200830900412383,False,Outside the MI shortlist,,,5,Tuned singles
+policy_deductable,0.0004419641725572354,False,Outside the MI shortlist,,,5,Tuned singles
+policy_state,0.0002613679745291919,False,Excluded by configuration,,,5,Tuned singles
+policy_csl,0.0001441770248202523,False,Outside the MI shortlist,,,5,Tuned singles
+months_as_customer,0.0,False,Outside the MI shortlist,,,5,Tuned singles
+capital-gains,0.0,False,Excluded by configuration,,,5,Tuned singles
+capital-loss,0.0,False,Excluded by configuration,,,5,Tuned singles
+incident_severity,0.12284743847068766,True,Retained,,,5,Conditional interactions
+insured_hobbies,0.10006352952144469,False,Excluded by configuration,,,5,Conditional interactions
+age,0.06409297158106297,False,Excluded by configuration,,,5,Conditional interactions
+auto_model,0.046534510007013134,False,Excluded by configuration,,,5,Conditional interactions
+total_claim_amount,0.02953603966176166,True,Retained,,,5,Conditional interactions
+property_claim,0.028664216287384914,False,Numerical Pearson redundancy,total_claim_amount,0.8199207792271743,5,Conditional interactions
+injury_claim,0.01896457627482695,False,Numerical Pearson redundancy,total_claim_amount,0.820625782998564,5,Conditional interactions
+authorities_contacted,0.0187577078230946,True,Retained,,,5,Conditional interactions
+incident_type,0.01861133489510649,True,Retained,,,5,Conditional interactions
+collision_type,0.017778771665615707,False,Outside the MI shortlist,,,5,Conditional interactions
+vehicle_claim,0.01622131499870494,False,Outside the MI shortlist,,,5,Conditional interactions
+incident_hour_of_the_day,0.014790815182332384,False,Outside the MI shortlist,,,5,Conditional interactions
+auto_make,0.01426800132857084,False,Excluded by configuration,,,5,Conditional interactions
+policy_annual_premium,0.013865356667002393,False,Outside the MI shortlist,,,5,Conditional interactions
+umbrella_limit,0.011463164030235319,False,Outside the MI shortlist,,,5,Conditional interactions
+incident_state,0.010307284792319772,False,Excluded by configuration,,,5,Conditional interactions
+insured_occupation,0.00987860462771728,False,Excluded by configuration,,,5,Conditional interactions
+insured_relationship,0.006017393795598763,False,Excluded by configuration,,,5,Conditional interactions
+property_damage,0.0058623380702375605,False,Outside the MI shortlist,,,5,Conditional interactions
+witnesses,0.004137538013628234,False,Outside the MI shortlist,,,5,Conditional interactions
+insured_education_level,0.003540964903576041,False,Excluded by configuration,,,5,Conditional interactions
+incident_city,0.0014423352404028394,False,Excluded by configuration,,,5,Conditional interactions
+bodily_injuries,0.001161577223214194,False,Outside the MI shortlist,,,5,Conditional interactions
+number_of_vehicles_involved,0.0009589359979869129,False,Outside the MI shortlist,,,5,Conditional interactions
+police_report_available,0.00047200830900412383,False,Outside the MI shortlist,,,5,Conditional interactions
+policy_deductable,0.0004419641725572354,False,Outside the MI shortlist,,,5,Conditional interactions
+policy_state,0.0002613679745291919,False,Excluded by configuration,,,5,Conditional interactions
+policy_csl,0.0001441770248202523,False,Outside the MI shortlist,,,5,Conditional interactions
+months_as_customer,0.0,False,Outside the MI shortlist,,,5,Conditional interactions
+capital-gains,0.0,False,Excluded by configuration,,,5,Conditional interactions
+capital-loss,0.0,False,Excluded by configuration,,,5,Conditional interactions

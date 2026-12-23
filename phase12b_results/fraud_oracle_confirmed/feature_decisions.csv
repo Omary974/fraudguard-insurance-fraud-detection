@@ -1,0 +1,801 @@
+feature,mi_score,selected,reason,retained_feature,association,outer_fold,ablation
+PolicyType,0.01750858012841721,True,Retained,,,1,Baseline
+BasePolicy,0.016587221182708445,True,Retained,,,1,Baseline
+VehicleCategory,0.011254048366995641,True,Retained,,,1,Baseline
+Fault,0.010852921290299656,True,Retained,,,1,Baseline
+PolicyNumber,0.0038437049265300782,False,Excluded by configuration,,,1,Baseline
+Age,0.003515825206274359,False,Excluded by configuration,,,1,Baseline
+Make,0.002301572944336052,True,Retained,,,1,Baseline
+AddressChange_Claim,0.002257400714841015,True,Retained,,,1,Baseline
+Deductible,0.0020650411188710954,True,Retained,,,1,Baseline
+Month,0.0017967637970575084,True,Retained,,,1,Baseline
+MonthClaimed,0.0016346471102562095,True,Retained,,,1,Baseline
+VehiclePrice,0.0016328372618388451,True,Retained,,,1,Baseline
+PastNumberOfClaims,0.0015353093467726855,False,Outside the MI shortlist,,,1,Baseline
+AgeOfPolicyHolder,0.001058400258580955,False,Excluded by configuration,,,1,Baseline
+NumberOfSuppliments,0.0009364637712062016,False,Outside the MI shortlist,,,1,Baseline
+AgeOfVehicle,0.0008860192311940915,False,Outside the MI shortlist,,,1,Baseline
+AgentType,0.0006759926269701286,False,Outside the MI shortlist,,,1,Baseline
+Days_Policy_Accident,0.00043892270102274713,False,Outside the MI shortlist,,,1,Baseline
+DayOfWeek,0.00038263447256556976,False,Outside the MI shortlist,,,1,Baseline
+DayOfWeekClaimed,0.00036832926136592123,False,Outside the MI shortlist,,,1,Baseline
+Sex,0.0003347652990447897,False,Excluded by configuration,,,1,Baseline
+WeekOfMonth,0.0003122422624576224,False,Outside the MI shortlist,,,1,Baseline
+Days_Policy_Claim,0.00021575048473466345,False,Outside the MI shortlist,,,1,Baseline
+AccidentArea,0.00019552294063319986,False,Outside the MI shortlist,,,1,Baseline
+Year,0.00019188347408420625,False,Outside the MI shortlist,,,1,Baseline
+WeekOfMonthClaimed,0.00016773716926300405,False,Outside the MI shortlist,,,1,Baseline
+PoliceReportFiled,0.00013594838857592263,False,Outside the MI shortlist,,,1,Baseline
+DriverRating,0.0001202546773703822,False,Outside the MI shortlist,,,1,Baseline
+WitnessPresent,3.670132071360854e-05,False,Outside the MI shortlist,,,1,Baseline
+NumberOfCars,2.7548764996535046e-05,False,Outside the MI shortlist,,,1,Baseline
+MaritalStatus,1.3363299439982969e-05,False,Excluded by configuration,,,1,Baseline
+RepNumber,0.0,False,Excluded by configuration,,,1,Baseline
+PolicyType,0.01750858012841721,True,Retained,,,1,Pearson + refill
+BasePolicy,0.016587221182708445,True,Retained,,,1,Pearson + refill
+VehicleCategory,0.011254048366995641,True,Retained,,,1,Pearson + refill
+Fault,0.010852921290299656,True,Retained,,,1,Pearson + refill
+PolicyNumber,0.0038437049265300782,False,Excluded by configuration,,,1,Pearson + refill
+Age,0.003515825206274359,False,Excluded by configuration,,,1,Pearson + refill
+Make,0.002301572944336052,True,Retained,,,1,Pearson + refill
+AddressChange_Claim,0.002257400714841015,True,Retained,,,1,Pearson + refill
+Deductible,0.0020650411188710954,True,Retained,,,1,Pearson + refill
+Month,0.0017967637970575084,True,Retained,,,1,Pearson + refill
+MonthClaimed,0.0016346471102562095,True,Retained,,,1,Pearson + refill
+VehiclePrice,0.0016328372618388451,True,Retained,,,1,Pearson + refill
+PastNumberOfClaims,0.0015353093467726855,False,Outside the MI shortlist,,,1,Pearson + refill
+AgeOfPolicyHolder,0.001058400258580955,False,Excluded by configuration,,,1,Pearson + refill
+NumberOfSuppliments,0.0009364637712062016,False,Outside the MI shortlist,,,1,Pearson + refill
+AgeOfVehicle,0.0008860192311940915,False,Outside the MI shortlist,,,1,Pearson + refill
+AgentType,0.0006759926269701286,False,Outside the MI shortlist,,,1,Pearson + refill
+Days_Policy_Accident,0.00043892270102274713,False,Outside the MI shortlist,,,1,Pearson + refill
+DayOfWeek,0.00038263447256556976,False,Outside the MI shortlist,,,1,Pearson + refill
+DayOfWeekClaimed,0.00036832926136592123,False,Outside the MI shortlist,,,1,Pearson + refill
+Sex,0.0003347652990447897,False,Excluded by configuration,,,1,Pearson + refill
+WeekOfMonth,0.0003122422624576224,False,Outside the MI shortlist,,,1,Pearson + refill
+Days_Policy_Claim,0.00021575048473466345,False,Outside the MI shortlist,,,1,Pearson + refill
+AccidentArea,0.00019552294063319986,False,Outside the MI shortlist,,,1,Pearson + refill
+Year,0.00019188347408420625,False,Outside the MI shortlist,,,1,Pearson + refill
+WeekOfMonthClaimed,0.00016773716926300405,False,Outside the MI shortlist,,,1,Pearson + refill
+PoliceReportFiled,0.00013594838857592263,False,Outside the MI shortlist,,,1,Pearson + refill
+DriverRating,0.0001202546773703822,False,Outside the MI shortlist,,,1,Pearson + refill
+WitnessPresent,3.670132071360854e-05,False,Outside the MI shortlist,,,1,Pearson + refill
+NumberOfCars,2.7548764996535046e-05,False,Outside the MI shortlist,,,1,Pearson + refill
+MaritalStatus,1.3363299439982969e-05,False,Excluded by configuration,,,1,Pearson + refill
+RepNumber,0.0,False,Excluded by configuration,,,1,Pearson + refill
+PolicyType,0.01750858012841721,True,Retained,,,1,Categorical NMI
+BasePolicy,0.016587221182708445,False,Directional categorical MI redundancy,PolicyType,0.9999999999999996,1,Categorical NMI
+VehicleCategory,0.011254048366995641,False,Directional categorical MI redundancy,PolicyType,0.9999999999999997,1,Categorical NMI
+Fault,0.010852921290299656,True,Retained,,,1,Categorical NMI
+PolicyNumber,0.0038437049265300782,False,Excluded by configuration,,,1,Categorical NMI
+Age,0.003515825206274359,False,Excluded by configuration,,,1,Categorical NMI
+Make,0.002301572944336052,True,Retained,,,1,Categorical NMI
+AddressChange_Claim,0.002257400714841015,True,Retained,,,1,Categorical NMI
+Deductible,0.0020650411188710954,True,Retained,,,1,Categorical NMI
+Month,0.0017967637970575084,True,Retained,,,1,Categorical NMI
+MonthClaimed,0.0016346471102562095,True,Retained,,,1,Categorical NMI
+VehiclePrice,0.0016328372618388451,True,Retained,,,1,Categorical NMI
+PastNumberOfClaims,0.0015353093467726855,True,Retained,,,1,Categorical NMI
+AgeOfPolicyHolder,0.001058400258580955,False,Excluded by configuration,,,1,Categorical NMI
+NumberOfSuppliments,0.0009364637712062016,True,Retained,,,1,Categorical NMI
+AgeOfVehicle,0.0008860192311940915,False,Outside the MI shortlist,,,1,Categorical NMI
+AgentType,0.0006759926269701286,False,Outside the MI shortlist,,,1,Categorical NMI
+Days_Policy_Accident,0.00043892270102274713,False,Outside the MI shortlist,,,1,Categorical NMI
+DayOfWeek,0.00038263447256556976,False,Outside the MI shortlist,,,1,Categorical NMI
+DayOfWeekClaimed,0.00036832926136592123,False,Outside the MI shortlist,,,1,Categorical NMI
+Sex,0.0003347652990447897,False,Excluded by configuration,,,1,Categorical NMI
+WeekOfMonth,0.0003122422624576224,False,Outside the MI shortlist,,,1,Categorical NMI
+Days_Policy_Claim,0.00021575048473466345,False,Outside the MI shortlist,,,1,Categorical NMI
+AccidentArea,0.00019552294063319986,False,Outside the MI shortlist,,,1,Categorical NMI
+Year,0.00019188347408420625,False,Outside the MI shortlist,,,1,Categorical NMI
+WeekOfMonthClaimed,0.00016773716926300405,False,Outside the MI shortlist,,,1,Categorical NMI
+PoliceReportFiled,0.00013594838857592263,False,Outside the MI shortlist,,,1,Categorical NMI
+DriverRating,0.0001202546773703822,False,Outside the MI shortlist,,,1,Categorical NMI
+WitnessPresent,3.670132071360854e-05,False,Outside the MI shortlist,,,1,Categorical NMI
+NumberOfCars,2.7548764996535046e-05,False,Outside the MI shortlist,,,1,Categorical NMI
+MaritalStatus,1.3363299439982969e-05,False,Excluded by configuration,,,1,Categorical NMI
+RepNumber,0.0,False,Excluded by configuration,,,1,Categorical NMI
+PolicyType,0.01750858012841721,True,Retained,,,1,Tuned singles
+BasePolicy,0.016587221182708445,False,Directional categorical MI redundancy,PolicyType,0.9999999999999996,1,Tuned singles
+VehicleCategory,0.011254048366995641,False,Directional categorical MI redundancy,PolicyType,0.9999999999999997,1,Tuned singles
+Fault,0.010852921290299656,True,Retained,,,1,Tuned singles
+PolicyNumber,0.0038437049265300782,False,Excluded by configuration,,,1,Tuned singles
+Age,0.003515825206274359,False,Excluded by configuration,,,1,Tuned singles
+Make,0.002301572944336052,True,Retained,,,1,Tuned singles
+AddressChange_Claim,0.002257400714841015,True,Retained,,,1,Tuned singles
+Deductible,0.0020650411188710954,True,Retained,,,1,Tuned singles
+Month,0.0017967637970575084,True,Retained,,,1,Tuned singles
+MonthClaimed,0.0016346471102562095,False,Outside the MI shortlist,,,1,Tuned singles
+VehiclePrice,0.0016328372618388451,False,Outside the MI shortlist,,,1,Tuned singles
+PastNumberOfClaims,0.0015353093467726855,False,Outside the MI shortlist,,,1,Tuned singles
+AgeOfPolicyHolder,0.001058400258580955,False,Excluded by configuration,,,1,Tuned singles
+NumberOfSuppliments,0.0009364637712062016,False,Outside the MI shortlist,,,1,Tuned singles
+AgeOfVehicle,0.0008860192311940915,False,Outside the MI shortlist,,,1,Tuned singles
+AgentType,0.0006759926269701286,False,Outside the MI shortlist,,,1,Tuned singles
+Days_Policy_Accident,0.00043892270102274713,False,Outside the MI shortlist,,,1,Tuned singles
+DayOfWeek,0.00038263447256556976,False,Outside the MI shortlist,,,1,Tuned singles
+DayOfWeekClaimed,0.00036832926136592123,False,Outside the MI shortlist,,,1,Tuned singles
+Sex,0.0003347652990447897,False,Excluded by configuration,,,1,Tuned singles
+WeekOfMonth,0.0003122422624576224,False,Outside the MI shortlist,,,1,Tuned singles
+Days_Policy_Claim,0.00021575048473466345,False,Outside the MI shortlist,,,1,Tuned singles
+AccidentArea,0.00019552294063319986,False,Outside the MI shortlist,,,1,Tuned singles
+Year,0.00019188347408420625,False,Outside the MI shortlist,,,1,Tuned singles
+WeekOfMonthClaimed,0.00016773716926300405,False,Outside the MI shortlist,,,1,Tuned singles
+PoliceReportFiled,0.00013594838857592263,False,Outside the MI shortlist,,,1,Tuned singles
+DriverRating,0.0001202546773703822,False,Outside the MI shortlist,,,1,Tuned singles
+WitnessPresent,3.670132071360854e-05,False,Outside the MI shortlist,,,1,Tuned singles
+NumberOfCars,2.7548764996535046e-05,False,Outside the MI shortlist,,,1,Tuned singles
+MaritalStatus,1.3363299439982969e-05,False,Excluded by configuration,,,1,Tuned singles
+RepNumber,0.0,False,Excluded by configuration,,,1,Tuned singles
+PolicyType,0.01750858012841721,True,Retained,,,1,Conditional interactions
+BasePolicy,0.016587221182708445,False,Directional categorical MI redundancy,PolicyType,0.9999999999999996,1,Conditional interactions
+VehicleCategory,0.011254048366995641,False,Directional categorical MI redundancy,PolicyType,0.9999999999999997,1,Conditional interactions
+Fault,0.010852921290299656,True,Retained,,,1,Conditional interactions
+PolicyNumber,0.0038437049265300782,False,Excluded by configuration,,,1,Conditional interactions
+Age,0.003515825206274359,False,Excluded by configuration,,,1,Conditional interactions
+Make,0.002301572944336052,True,Retained,,,1,Conditional interactions
+AddressChange_Claim,0.002257400714841015,True,Retained,,,1,Conditional interactions
+Deductible,0.0020650411188710954,True,Retained,,,1,Conditional interactions
+Month,0.0017967637970575084,True,Retained,,,1,Conditional interactions
+MonthClaimed,0.0016346471102562095,False,Outside the MI shortlist,,,1,Conditional interactions
+VehiclePrice,0.0016328372618388451,False,Outside the MI shortlist,,,1,Conditional interactions
+PastNumberOfClaims,0.0015353093467726855,False,Outside the MI shortlist,,,1,Conditional interactions
+AgeOfPolicyHolder,0.001058400258580955,False,Excluded by configuration,,,1,Conditional interactions
+NumberOfSuppliments,0.0009364637712062016,False,Outside the MI shortlist,,,1,Conditional interactions
+AgeOfVehicle,0.0008860192311940915,False,Outside the MI shortlist,,,1,Conditional interactions
+AgentType,0.0006759926269701286,False,Outside the MI shortlist,,,1,Conditional interactions
+Days_Policy_Accident,0.00043892270102274713,False,Outside the MI shortlist,,,1,Conditional interactions
+DayOfWeek,0.00038263447256556976,False,Outside the MI shortlist,,,1,Conditional interactions
+DayOfWeekClaimed,0.00036832926136592123,False,Outside the MI shortlist,,,1,Conditional interactions
+Sex,0.0003347652990447897,False,Excluded by configuration,,,1,Conditional interactions
+WeekOfMonth,0.0003122422624576224,False,Outside the MI shortlist,,,1,Conditional interactions
+Days_Policy_Claim,0.00021575048473466345,False,Outside the MI shortlist,,,1,Conditional interactions
+AccidentArea,0.00019552294063319986,False,Outside the MI shortlist,,,1,Conditional interactions
+Year,0.00019188347408420625,False,Outside the MI shortlist,,,1,Conditional interactions
+WeekOfMonthClaimed,0.00016773716926300405,False,Outside the MI shortlist,,,1,Conditional interactions
+PoliceReportFiled,0.00013594838857592263,False,Outside the MI shortlist,,,1,Conditional interactions
+DriverRating,0.0001202546773703822,False,Outside the MI shortlist,,,1,Conditional interactions
+WitnessPresent,3.670132071360854e-05,False,Outside the MI shortlist,,,1,Conditional interactions
+NumberOfCars,2.7548764996535046e-05,False,Outside the MI shortlist,,,1,Conditional interactions
+MaritalStatus,1.3363299439982969e-05,False,Excluded by configuration,,,1,Conditional interactions
+RepNumber,0.0,False,Excluded by configuration,,,1,Conditional interactions
+PolicyType,0.01779587275083312,True,Retained,,,2,Baseline
+BasePolicy,0.017086595056211278,True,Retained,,,2,Baseline
+VehicleCategory,0.012707807886470378,True,Retained,,,2,Baseline
+Fault,0.01210427676644412,True,Retained,,,2,Baseline
+PolicyNumber,0.002897811809719375,False,Excluded by configuration,,,2,Baseline
+Make,0.00285246026813477,True,Retained,,,2,Baseline
+AddressChange_Claim,0.0020779766567584875,True,Retained,,,2,Baseline
+PastNumberOfClaims,0.002022551285040041,True,Retained,,,2,Baseline
+Age,0.0018666783748821913,False,Excluded by configuration,,,2,Baseline
+Deductible,0.0018208364057493663,True,Retained,,,2,Baseline
+VehiclePrice,0.0017209568337513987,True,Retained,,,2,Baseline
+MonthClaimed,0.0015067742745934849,True,Retained,,,2,Baseline
+RepNumber,0.001464443113675884,False,Excluded by configuration,,,2,Baseline
+Month,0.0012687962597439494,False,Outside the MI shortlist,,,2,Baseline
+NumberOfSuppliments,0.0009646432762918274,False,Outside the MI shortlist,,,2,Baseline
+AgeOfPolicyHolder,0.0009233888267908541,False,Excluded by configuration,,,2,Baseline
+AgeOfVehicle,0.0008223579649309796,False,Outside the MI shortlist,,,2,Baseline
+Sex,0.0006248761124076005,False,Excluded by configuration,,,2,Baseline
+AgentType,0.0005005082001349813,False,Outside the MI shortlist,,,2,Baseline
+DayOfWeek,0.00044736943046264077,False,Outside the MI shortlist,,,2,Baseline
+Year,0.00037000677030796236,False,Outside the MI shortlist,,,2,Baseline
+Days_Policy_Accident,0.0003394440854148169,False,Outside the MI shortlist,,,2,Baseline
+Days_Policy_Claim,0.0003037690278381353,False,Outside the MI shortlist,,,2,Baseline
+AccidentArea,0.0002374408105627404,False,Outside the MI shortlist,,,2,Baseline
+PoliceReportFiled,0.00023488645161747618,False,Outside the MI shortlist,,,2,Baseline
+WeekOfMonthClaimed,0.0002040313667895817,False,Outside the MI shortlist,,,2,Baseline
+DayOfWeekClaimed,0.00018271006531177464,False,Outside the MI shortlist,,,2,Baseline
+NumberOfCars,0.00013582835859123174,False,Outside the MI shortlist,,,2,Baseline
+WeekOfMonth,0.00011294610945855946,False,Outside the MI shortlist,,,2,Baseline
+MaritalStatus,3.5489460869665224e-05,False,Excluded by configuration,,,2,Baseline
+WitnessPresent,2.9284886887824546e-05,False,Outside the MI shortlist,,,2,Baseline
+DriverRating,6.064784717180194e-06,False,Outside the MI shortlist,,,2,Baseline
+PolicyType,0.01779587275083312,True,Retained,,,2,Pearson + refill
+BasePolicy,0.017086595056211278,True,Retained,,,2,Pearson + refill
+VehicleCategory,0.012707807886470378,True,Retained,,,2,Pearson + refill
+Fault,0.01210427676644412,True,Retained,,,2,Pearson + refill
+PolicyNumber,0.002897811809719375,False,Excluded by configuration,,,2,Pearson + refill
+Make,0.00285246026813477,True,Retained,,,2,Pearson + refill
+AddressChange_Claim,0.0020779766567584875,True,Retained,,,2,Pearson + refill
+PastNumberOfClaims,0.002022551285040041,True,Retained,,,2,Pearson + refill
+Age,0.0018666783748821913,False,Excluded by configuration,,,2,Pearson + refill
+Deductible,0.0018208364057493663,True,Retained,,,2,Pearson + refill
+VehiclePrice,0.0017209568337513987,True,Retained,,,2,Pearson + refill
+MonthClaimed,0.0015067742745934849,True,Retained,,,2,Pearson + refill
+RepNumber,0.001464443113675884,False,Excluded by configuration,,,2,Pearson + refill
+Month,0.0012687962597439494,False,Outside the MI shortlist,,,2,Pearson + refill
+NumberOfSuppliments,0.0009646432762918274,False,Outside the MI shortlist,,,2,Pearson + refill
+AgeOfPolicyHolder,0.0009233888267908541,False,Excluded by configuration,,,2,Pearson + refill
+AgeOfVehicle,0.0008223579649309796,False,Outside the MI shortlist,,,2,Pearson + refill
+Sex,0.0006248761124076005,False,Excluded by configuration,,,2,Pearson + refill
+AgentType,0.0005005082001349813,False,Outside the MI shortlist,,,2,Pearson + refill
+DayOfWeek,0.00044736943046264077,False,Outside the MI shortlist,,,2,Pearson + refill
+Year,0.00037000677030796236,False,Outside the MI shortlist,,,2,Pearson + refill
+Days_Policy_Accident,0.0003394440854148169,False,Outside the MI shortlist,,,2,Pearson + refill
+Days_Policy_Claim,0.0003037690278381353,False,Outside the MI shortlist,,,2,Pearson + refill
+AccidentArea,0.0002374408105627404,False,Outside the MI shortlist,,,2,Pearson + refill
+PoliceReportFiled,0.00023488645161747618,False,Outside the MI shortlist,,,2,Pearson + refill
+WeekOfMonthClaimed,0.0002040313667895817,False,Outside the MI shortlist,,,2,Pearson + refill
+DayOfWeekClaimed,0.00018271006531177464,False,Outside the MI shortlist,,,2,Pearson + refill
+NumberOfCars,0.00013582835859123174,False,Outside the MI shortlist,,,2,Pearson + refill
+WeekOfMonth,0.00011294610945855946,False,Outside the MI shortlist,,,2,Pearson + refill
+MaritalStatus,3.5489460869665224e-05,False,Excluded by configuration,,,2,Pearson + refill
+WitnessPresent,2.9284886887824546e-05,False,Outside the MI shortlist,,,2,Pearson + refill
+DriverRating,6.064784717180194e-06,False,Outside the MI shortlist,,,2,Pearson + refill
+PolicyType,0.01779587275083312,True,Retained,,,2,Categorical NMI
+BasePolicy,0.017086595056211278,False,Directional categorical MI redundancy,PolicyType,1.0,2,Categorical NMI
+VehicleCategory,0.012707807886470378,False,Directional categorical MI redundancy,PolicyType,0.9999999999999994,2,Categorical NMI
+Fault,0.01210427676644412,True,Retained,,,2,Categorical NMI
+PolicyNumber,0.002897811809719375,False,Excluded by configuration,,,2,Categorical NMI
+Make,0.00285246026813477,True,Retained,,,2,Categorical NMI
+AddressChange_Claim,0.0020779766567584875,True,Retained,,,2,Categorical NMI
+PastNumberOfClaims,0.002022551285040041,True,Retained,,,2,Categorical NMI
+Age,0.0018666783748821913,False,Excluded by configuration,,,2,Categorical NMI
+Deductible,0.0018208364057493663,True,Retained,,,2,Categorical NMI
+VehiclePrice,0.0017209568337513987,True,Retained,,,2,Categorical NMI
+MonthClaimed,0.0015067742745934849,True,Retained,,,2,Categorical NMI
+RepNumber,0.001464443113675884,False,Excluded by configuration,,,2,Categorical NMI
+Month,0.0012687962597439494,True,Retained,,,2,Categorical NMI
+NumberOfSuppliments,0.0009646432762918274,True,Retained,,,2,Categorical NMI
+AgeOfPolicyHolder,0.0009233888267908541,False,Excluded by configuration,,,2,Categorical NMI
+AgeOfVehicle,0.0008223579649309796,False,Outside the MI shortlist,,,2,Categorical NMI
+Sex,0.0006248761124076005,False,Excluded by configuration,,,2,Categorical NMI
+AgentType,0.0005005082001349813,False,Outside the MI shortlist,,,2,Categorical NMI
+DayOfWeek,0.00044736943046264077,False,Outside the MI shortlist,,,2,Categorical NMI
+Year,0.00037000677030796236,False,Outside the MI shortlist,,,2,Categorical NMI
+Days_Policy_Accident,0.0003394440854148169,False,Outside the MI shortlist,,,2,Categorical NMI
+Days_Policy_Claim,0.0003037690278381353,False,Outside the MI shortlist,,,2,Categorical NMI
+AccidentArea,0.0002374408105627404,False,Outside the MI shortlist,,,2,Categorical NMI
+PoliceReportFiled,0.00023488645161747618,False,Outside the MI shortlist,,,2,Categorical NMI
+WeekOfMonthClaimed,0.0002040313667895817,False,Outside the MI shortlist,,,2,Categorical NMI
+DayOfWeekClaimed,0.00018271006531177464,False,Outside the MI shortlist,,,2,Categorical NMI
+NumberOfCars,0.00013582835859123174,False,Outside the MI shortlist,,,2,Categorical NMI
+WeekOfMonth,0.00011294610945855946,False,Outside the MI shortlist,,,2,Categorical NMI
+MaritalStatus,3.5489460869665224e-05,False,Excluded by configuration,,,2,Categorical NMI
+WitnessPresent,2.9284886887824546e-05,False,Outside the MI shortlist,,,2,Categorical NMI
+DriverRating,6.064784717180194e-06,False,Outside the MI shortlist,,,2,Categorical NMI
+PolicyType,0.01779587275083312,True,Retained,,,2,Tuned singles
+BasePolicy,0.017086595056211278,False,Directional categorical MI redundancy,PolicyType,1.0,2,Tuned singles
+VehicleCategory,0.012707807886470378,False,Directional categorical MI redundancy,PolicyType,0.9999999999999994,2,Tuned singles
+Fault,0.01210427676644412,True,Retained,,,2,Tuned singles
+PolicyNumber,0.002897811809719375,False,Excluded by configuration,,,2,Tuned singles
+Make,0.00285246026813477,True,Retained,,,2,Tuned singles
+AddressChange_Claim,0.0020779766567584875,True,Retained,,,2,Tuned singles
+PastNumberOfClaims,0.002022551285040041,True,Retained,,,2,Tuned singles
+Age,0.0018666783748821913,False,Excluded by configuration,,,2,Tuned singles
+Deductible,0.0018208364057493663,True,Retained,,,2,Tuned singles
+VehiclePrice,0.0017209568337513987,True,Retained,,,2,Tuned singles
+MonthClaimed,0.0015067742745934849,True,Retained,,,2,Tuned singles
+RepNumber,0.001464443113675884,False,Excluded by configuration,,,2,Tuned singles
+Month,0.0012687962597439494,True,Retained,,,2,Tuned singles
+NumberOfSuppliments,0.0009646432762918274,True,Retained,,,2,Tuned singles
+AgeOfPolicyHolder,0.0009233888267908541,False,Excluded by configuration,,,2,Tuned singles
+AgeOfVehicle,0.0008223579649309796,False,Outside the MI shortlist,,,2,Tuned singles
+Sex,0.0006248761124076005,False,Excluded by configuration,,,2,Tuned singles
+AgentType,0.0005005082001349813,False,Outside the MI shortlist,,,2,Tuned singles
+DayOfWeek,0.00044736943046264077,False,Outside the MI shortlist,,,2,Tuned singles
+Year,0.00037000677030796236,False,Outside the MI shortlist,,,2,Tuned singles
+Days_Policy_Accident,0.0003394440854148169,False,Outside the MI shortlist,,,2,Tuned singles
+Days_Policy_Claim,0.0003037690278381353,False,Outside the MI shortlist,,,2,Tuned singles
+AccidentArea,0.0002374408105627404,False,Outside the MI shortlist,,,2,Tuned singles
+PoliceReportFiled,0.00023488645161747618,False,Outside the MI shortlist,,,2,Tuned singles
+WeekOfMonthClaimed,0.0002040313667895817,False,Outside the MI shortlist,,,2,Tuned singles
+DayOfWeekClaimed,0.00018271006531177464,False,Outside the MI shortlist,,,2,Tuned singles
+NumberOfCars,0.00013582835859123174,False,Outside the MI shortlist,,,2,Tuned singles
+WeekOfMonth,0.00011294610945855946,False,Outside the MI shortlist,,,2,Tuned singles
+MaritalStatus,3.5489460869665224e-05,False,Excluded by configuration,,,2,Tuned singles
+WitnessPresent,2.9284886887824546e-05,False,Outside the MI shortlist,,,2,Tuned singles
+DriverRating,6.064784717180194e-06,False,Outside the MI shortlist,,,2,Tuned singles
+PolicyType,0.01779587275083312,True,Retained,,,2,Conditional interactions
+BasePolicy,0.017086595056211278,False,Directional categorical MI redundancy,PolicyType,1.0,2,Conditional interactions
+VehicleCategory,0.012707807886470378,False,Directional categorical MI redundancy,PolicyType,0.9999999999999994,2,Conditional interactions
+Fault,0.01210427676644412,True,Retained,,,2,Conditional interactions
+PolicyNumber,0.002897811809719375,False,Excluded by configuration,,,2,Conditional interactions
+Make,0.00285246026813477,True,Retained,,,2,Conditional interactions
+AddressChange_Claim,0.0020779766567584875,True,Retained,,,2,Conditional interactions
+PastNumberOfClaims,0.002022551285040041,True,Retained,,,2,Conditional interactions
+Age,0.0018666783748821913,False,Excluded by configuration,,,2,Conditional interactions
+Deductible,0.0018208364057493663,True,Retained,,,2,Conditional interactions
+VehiclePrice,0.0017209568337513987,True,Retained,,,2,Conditional interactions
+MonthClaimed,0.0015067742745934849,True,Retained,,,2,Conditional interactions
+RepNumber,0.001464443113675884,False,Excluded by configuration,,,2,Conditional interactions
+Month,0.0012687962597439494,True,Retained,,,2,Conditional interactions
+NumberOfSuppliments,0.0009646432762918274,True,Retained,,,2,Conditional interactions
+AgeOfPolicyHolder,0.0009233888267908541,False,Excluded by configuration,,,2,Conditional interactions
+AgeOfVehicle,0.0008223579649309796,False,Outside the MI shortlist,,,2,Conditional interactions
+Sex,0.0006248761124076005,False,Excluded by configuration,,,2,Conditional interactions
+AgentType,0.0005005082001349813,False,Outside the MI shortlist,,,2,Conditional interactions
+DayOfWeek,0.00044736943046264077,False,Outside the MI shortlist,,,2,Conditional interactions
+Year,0.00037000677030796236,False,Outside the MI shortlist,,,2,Conditional interactions
+Days_Policy_Accident,0.0003394440854148169,False,Outside the MI shortlist,,,2,Conditional interactions
+Days_Policy_Claim,0.0003037690278381353,False,Outside the MI shortlist,,,2,Conditional interactions
+AccidentArea,0.0002374408105627404,False,Outside the MI shortlist,,,2,Conditional interactions
+PoliceReportFiled,0.00023488645161747618,False,Outside the MI shortlist,,,2,Conditional interactions
+WeekOfMonthClaimed,0.0002040313667895817,False,Outside the MI shortlist,,,2,Conditional interactions
+DayOfWeekClaimed,0.00018271006531177464,False,Outside the MI shortlist,,,2,Conditional interactions
+NumberOfCars,0.00013582835859123174,False,Outside the MI shortlist,,,2,Conditional interactions
+WeekOfMonth,0.00011294610945855946,False,Outside the MI shortlist,,,2,Conditional interactions
+MaritalStatus,3.5489460869665224e-05,False,Excluded by configuration,,,2,Conditional interactions
+WitnessPresent,2.9284886887824546e-05,False,Outside the MI shortlist,,,2,Conditional interactions
+DriverRating,6.064784717180194e-06,False,Outside the MI shortlist,,,2,Conditional interactions
+PolicyType,0.018024033169998024,True,Retained,,,3,Baseline
+BasePolicy,0.01729077379017625,True,Retained,,,3,Baseline
+VehicleCategory,0.011836598821180228,True,Retained,,,3,Baseline
+Fault,0.010889642701793741,True,Retained,,,3,Baseline
+AddressChange_Claim,0.002984074595668032,True,Retained,,,3,Baseline
+Make,0.002371938228442826,True,Retained,,,3,Baseline
+Deductible,0.0021926944410422793,True,Retained,,,3,Baseline
+VehiclePrice,0.0020049700113593557,True,Retained,,,3,Baseline
+PastNumberOfClaims,0.0015979850367232769,True,Retained,,,3,Baseline
+Month,0.0015290967627019647,True,Retained,,,3,Baseline
+PolicyNumber,0.0012481662983323538,False,Excluded by configuration,,,3,Baseline
+MonthClaimed,0.001182214816735118,False,Outside the MI shortlist,,,3,Baseline
+AgentType,0.0006602744479119098,False,Outside the MI shortlist,,,3,Baseline
+NumberOfSuppliments,0.0006530802276612999,False,Outside the MI shortlist,,,3,Baseline
+AgeOfPolicyHolder,0.0006378718312164238,False,Excluded by configuration,,,3,Baseline
+AgeOfVehicle,0.00052031826939966,False,Outside the MI shortlist,,,3,Baseline
+Year,0.0003870065997319122,False,Outside the MI shortlist,,,3,Baseline
+Sex,0.0003684378607268987,False,Excluded by configuration,,,3,Baseline
+Days_Policy_Accident,0.0003665995716015428,False,Outside the MI shortlist,,,3,Baseline
+AccidentArea,0.0003099195180405953,False,Outside the MI shortlist,,,3,Baseline
+DayOfWeek,0.00027344832920411094,False,Outside the MI shortlist,,,3,Baseline
+DayOfWeekClaimed,0.00019119337585594455,False,Outside the MI shortlist,,,3,Baseline
+WeekOfMonth,0.0001492881749113259,False,Outside the MI shortlist,,,3,Baseline
+Days_Policy_Claim,0.0001438378852706161,False,Outside the MI shortlist,,,3,Baseline
+WeekOfMonthClaimed,0.00013848920365110498,False,Outside the MI shortlist,,,3,Baseline
+MaritalStatus,0.00013767445727283175,False,Excluded by configuration,,,3,Baseline
+WitnessPresent,0.00013514756914693212,False,Outside the MI shortlist,,,3,Baseline
+DriverRating,0.00012013435874441702,False,Outside the MI shortlist,,,3,Baseline
+PoliceReportFiled,0.00011073891150041506,False,Outside the MI shortlist,,,3,Baseline
+NumberOfCars,2.3991733415291614e-05,False,Outside the MI shortlist,,,3,Baseline
+Age,0.0,False,Excluded by configuration,,,3,Baseline
+RepNumber,0.0,False,Excluded by configuration,,,3,Baseline
+PolicyType,0.018024033169998024,True,Retained,,,3,Pearson + refill
+BasePolicy,0.01729077379017625,True,Retained,,,3,Pearson + refill
+VehicleCategory,0.011836598821180228,True,Retained,,,3,Pearson + refill
+Fault,0.010889642701793741,True,Retained,,,3,Pearson + refill
+AddressChange_Claim,0.002984074595668032,True,Retained,,,3,Pearson + refill
+Make,0.002371938228442826,True,Retained,,,3,Pearson + refill
+Deductible,0.0021926944410422793,True,Retained,,,3,Pearson + refill
+VehiclePrice,0.0020049700113593557,True,Retained,,,3,Pearson + refill
+PastNumberOfClaims,0.0015979850367232769,True,Retained,,,3,Pearson + refill
+Month,0.0015290967627019647,True,Retained,,,3,Pearson + refill
+PolicyNumber,0.0012481662983323538,False,Excluded by configuration,,,3,Pearson + refill
+MonthClaimed,0.001182214816735118,False,Outside the MI shortlist,,,3,Pearson + refill
+AgentType,0.0006602744479119098,False,Outside the MI shortlist,,,3,Pearson + refill
+NumberOfSuppliments,0.0006530802276612999,False,Outside the MI shortlist,,,3,Pearson + refill
+AgeOfPolicyHolder,0.0006378718312164238,False,Excluded by configuration,,,3,Pearson + refill
+AgeOfVehicle,0.00052031826939966,False,Outside the MI shortlist,,,3,Pearson + refill
+Year,0.0003870065997319122,False,Outside the MI shortlist,,,3,Pearson + refill
+Sex,0.0003684378607268987,False,Excluded by configuration,,,3,Pearson + refill
+Days_Policy_Accident,0.0003665995716015428,False,Outside the MI shortlist,,,3,Pearson + refill
+AccidentArea,0.0003099195180405953,False,Outside the MI shortlist,,,3,Pearson + refill
+DayOfWeek,0.00027344832920411094,False,Outside the MI shortlist,,,3,Pearson + refill
+DayOfWeekClaimed,0.00019119337585594455,False,Outside the MI shortlist,,,3,Pearson + refill
+WeekOfMonth,0.0001492881749113259,False,Outside the MI shortlist,,,3,Pearson + refill
+Days_Policy_Claim,0.0001438378852706161,False,Outside the MI shortlist,,,3,Pearson + refill
+WeekOfMonthClaimed,0.00013848920365110498,False,Outside the MI shortlist,,,3,Pearson + refill
+MaritalStatus,0.00013767445727283175,False,Excluded by configuration,,,3,Pearson + refill
+WitnessPresent,0.00013514756914693212,False,Outside the MI shortlist,,,3,Pearson + refill
+DriverRating,0.00012013435874441702,False,Outside the MI shortlist,,,3,Pearson + refill
+PoliceReportFiled,0.00011073891150041506,False,Outside the MI shortlist,,,3,Pearson + refill
+NumberOfCars,2.3991733415291614e-05,False,Outside the MI shortlist,,,3,Pearson + refill
+Age,0.0,False,Excluded by configuration,,,3,Pearson + refill
+RepNumber,0.0,False,Excluded by configuration,,,3,Pearson + refill
+PolicyType,0.018024033169998024,True,Retained,,,3,Categorical NMI
+BasePolicy,0.01729077379017625,False,Directional categorical MI redundancy,PolicyType,1.0,3,Categorical NMI
+VehicleCategory,0.011836598821180228,False,Directional categorical MI redundancy,PolicyType,1.0,3,Categorical NMI
+Fault,0.010889642701793741,True,Retained,,,3,Categorical NMI
+AddressChange_Claim,0.002984074595668032,True,Retained,,,3,Categorical NMI
+Make,0.002371938228442826,True,Retained,,,3,Categorical NMI
+Deductible,0.0021926944410422793,True,Retained,,,3,Categorical NMI
+VehiclePrice,0.0020049700113593557,True,Retained,,,3,Categorical NMI
+PastNumberOfClaims,0.0015979850367232769,True,Retained,,,3,Categorical NMI
+Month,0.0015290967627019647,True,Retained,,,3,Categorical NMI
+PolicyNumber,0.0012481662983323538,False,Excluded by configuration,,,3,Categorical NMI
+MonthClaimed,0.001182214816735118,True,Retained,,,3,Categorical NMI
+AgentType,0.0006602744479119098,True,Retained,,,3,Categorical NMI
+NumberOfSuppliments,0.0006530802276612999,False,Outside the MI shortlist,,,3,Categorical NMI
+AgeOfPolicyHolder,0.0006378718312164238,False,Excluded by configuration,,,3,Categorical NMI
+AgeOfVehicle,0.00052031826939966,False,Outside the MI shortlist,,,3,Categorical NMI
+Year,0.0003870065997319122,False,Outside the MI shortlist,,,3,Categorical NMI
+Sex,0.0003684378607268987,False,Excluded by configuration,,,3,Categorical NMI
+Days_Policy_Accident,0.0003665995716015428,False,Outside the MI shortlist,,,3,Categorical NMI
+AccidentArea,0.0003099195180405953,False,Outside the MI shortlist,,,3,Categorical NMI
+DayOfWeek,0.00027344832920411094,False,Outside the MI shortlist,,,3,Categorical NMI
+DayOfWeekClaimed,0.00019119337585594455,False,Outside the MI shortlist,,,3,Categorical NMI
+WeekOfMonth,0.0001492881749113259,False,Outside the MI shortlist,,,3,Categorical NMI
+Days_Policy_Claim,0.0001438378852706161,False,Outside the MI shortlist,,,3,Categorical NMI
+WeekOfMonthClaimed,0.00013848920365110498,False,Outside the MI shortlist,,,3,Categorical NMI
+MaritalStatus,0.00013767445727283175,False,Excluded by configuration,,,3,Categorical NMI
+WitnessPresent,0.00013514756914693212,False,Outside the MI shortlist,,,3,Categorical NMI
+DriverRating,0.00012013435874441702,False,Outside the MI shortlist,,,3,Categorical NMI
+PoliceReportFiled,0.00011073891150041506,False,Outside the MI shortlist,,,3,Categorical NMI
+NumberOfCars,2.3991733415291614e-05,False,Outside the MI shortlist,,,3,Categorical NMI
+Age,0.0,False,Excluded by configuration,,,3,Categorical NMI
+RepNumber,0.0,False,Excluded by configuration,,,3,Categorical NMI
+PolicyType,0.018024033169998024,True,Retained,,,3,Tuned singles
+BasePolicy,0.01729077379017625,False,Directional categorical MI redundancy,PolicyType,1.0,3,Tuned singles
+VehicleCategory,0.011836598821180228,False,Directional categorical MI redundancy,PolicyType,1.0,3,Tuned singles
+Fault,0.010889642701793741,True,Retained,,,3,Tuned singles
+AddressChange_Claim,0.002984074595668032,True,Retained,,,3,Tuned singles
+Make,0.002371938228442826,True,Retained,,,3,Tuned singles
+Deductible,0.0021926944410422793,True,Retained,,,3,Tuned singles
+VehiclePrice,0.0020049700113593557,True,Retained,,,3,Tuned singles
+PastNumberOfClaims,0.0015979850367232769,False,Outside the MI shortlist,,,3,Tuned singles
+Month,0.0015290967627019647,False,Outside the MI shortlist,,,3,Tuned singles
+PolicyNumber,0.0012481662983323538,False,Excluded by configuration,,,3,Tuned singles
+MonthClaimed,0.001182214816735118,False,Outside the MI shortlist,,,3,Tuned singles
+AgentType,0.0006602744479119098,False,Outside the MI shortlist,,,3,Tuned singles
+NumberOfSuppliments,0.0006530802276612999,False,Outside the MI shortlist,,,3,Tuned singles
+AgeOfPolicyHolder,0.0006378718312164238,False,Excluded by configuration,,,3,Tuned singles
+AgeOfVehicle,0.00052031826939966,False,Outside the MI shortlist,,,3,Tuned singles
+Year,0.0003870065997319122,False,Outside the MI shortlist,,,3,Tuned singles
+Sex,0.0003684378607268987,False,Excluded by configuration,,,3,Tuned singles
+Days_Policy_Accident,0.0003665995716015428,False,Outside the MI shortlist,,,3,Tuned singles
+AccidentArea,0.0003099195180405953,False,Outside the MI shortlist,,,3,Tuned singles
+DayOfWeek,0.00027344832920411094,False,Outside the MI shortlist,,,3,Tuned singles
+DayOfWeekClaimed,0.00019119337585594455,False,Outside the MI shortlist,,,3,Tuned singles
+WeekOfMonth,0.0001492881749113259,False,Outside the MI shortlist,,,3,Tuned singles
+Days_Policy_Claim,0.0001438378852706161,False,Outside the MI shortlist,,,3,Tuned singles
+WeekOfMonthClaimed,0.00013848920365110498,False,Outside the MI shortlist,,,3,Tuned singles
+MaritalStatus,0.00013767445727283175,False,Excluded by configuration,,,3,Tuned singles
+WitnessPresent,0.00013514756914693212,False,Outside the MI shortlist,,,3,Tuned singles
+DriverRating,0.00012013435874441702,False,Outside the MI shortlist,,,3,Tuned singles
+PoliceReportFiled,0.00011073891150041506,False,Outside the MI shortlist,,,3,Tuned singles
+NumberOfCars,2.3991733415291614e-05,False,Outside the MI shortlist,,,3,Tuned singles
+Age,0.0,False,Excluded by configuration,,,3,Tuned singles
+RepNumber,0.0,False,Excluded by configuration,,,3,Tuned singles
+PolicyType,0.018024033169998024,True,Retained,,,3,Conditional interactions
+BasePolicy,0.01729077379017625,False,Directional categorical MI redundancy,PolicyType,1.0,3,Conditional interactions
+VehicleCategory,0.011836598821180228,False,Directional categorical MI redundancy,PolicyType,1.0,3,Conditional interactions
+Fault,0.010889642701793741,True,Retained,,,3,Conditional interactions
+AddressChange_Claim,0.002984074595668032,True,Retained,,,3,Conditional interactions
+Make,0.002371938228442826,True,Retained,,,3,Conditional interactions
+Deductible,0.0021926944410422793,True,Retained,,,3,Conditional interactions
+VehiclePrice,0.0020049700113593557,True,Retained,,,3,Conditional interactions
+PastNumberOfClaims,0.0015979850367232769,False,Outside the MI shortlist,,,3,Conditional interactions
+Month,0.0015290967627019647,False,Outside the MI shortlist,,,3,Conditional interactions
+PolicyNumber,0.0012481662983323538,False,Excluded by configuration,,,3,Conditional interactions
+MonthClaimed,0.001182214816735118,False,Outside the MI shortlist,,,3,Conditional interactions
+AgentType,0.0006602744479119098,False,Outside the MI shortlist,,,3,Conditional interactions
+NumberOfSuppliments,0.0006530802276612999,False,Outside the MI shortlist,,,3,Conditional interactions
+AgeOfPolicyHolder,0.0006378718312164238,False,Excluded by configuration,,,3,Conditional interactions
+AgeOfVehicle,0.00052031826939966,False,Outside the MI shortlist,,,3,Conditional interactions
+Year,0.0003870065997319122,False,Outside the MI shortlist,,,3,Conditional interactions
+Sex,0.0003684378607268987,False,Excluded by configuration,,,3,Conditional interactions
+Days_Policy_Accident,0.0003665995716015428,False,Outside the MI shortlist,,,3,Conditional interactions
+AccidentArea,0.0003099195180405953,False,Outside the MI shortlist,,,3,Conditional interactions
+DayOfWeek,0.00027344832920411094,False,Outside the MI shortlist,,,3,Conditional interactions
+DayOfWeekClaimed,0.00019119337585594455,False,Outside the MI shortlist,,,3,Conditional interactions
+WeekOfMonth,0.0001492881749113259,False,Outside the MI shortlist,,,3,Conditional interactions
+Days_Policy_Claim,0.0001438378852706161,False,Outside the MI shortlist,,,3,Conditional interactions
+WeekOfMonthClaimed,0.00013848920365110498,False,Outside the MI shortlist,,,3,Conditional interactions
+MaritalStatus,0.00013767445727283175,False,Excluded by configuration,,,3,Conditional interactions
+WitnessPresent,0.00013514756914693212,False,Outside the MI shortlist,,,3,Conditional interactions
+DriverRating,0.00012013435874441702,False,Outside the MI shortlist,,,3,Conditional interactions
+PoliceReportFiled,0.00011073891150041506,False,Outside the MI shortlist,,,3,Conditional interactions
+NumberOfCars,2.3991733415291614e-05,False,Outside the MI shortlist,,,3,Conditional interactions
+Age,0.0,False,Excluded by configuration,,,3,Conditional interactions
+RepNumber,0.0,False,Excluded by configuration,,,3,Conditional interactions
+PolicyType,0.01690663497910711,True,Retained,,,4,Baseline
+BasePolicy,0.016120716539091244,True,Retained,,,4,Baseline
+Fault,0.011850118394225345,True,Retained,,,4,Baseline
+VehicleCategory,0.011186817732446085,True,Retained,,,4,Baseline
+PolicyNumber,0.0031387498922372803,False,Excluded by configuration,,,4,Baseline
+AddressChange_Claim,0.002816706693594572,True,Retained,,,4,Baseline
+RepNumber,0.0022466505304072903,False,Excluded by configuration,,,4,Baseline
+PastNumberOfClaims,0.0019973795602633918,True,Retained,,,4,Baseline
+Make,0.0018411612558233217,True,Retained,,,4,Baseline
+Deductible,0.0016100864209354507,True,Retained,,,4,Baseline
+VehiclePrice,0.0015525990597902535,True,Retained,,,4,Baseline
+Month,0.0014341812965120125,True,Retained,,,4,Baseline
+Age,0.0012828626605891902,False,Excluded by configuration,,,4,Baseline
+MonthClaimed,0.0012516600340371732,False,Outside the MI shortlist,,,4,Baseline
+Sex,0.0006778031724081375,False,Excluded by configuration,,,4,Baseline
+AgeOfPolicyHolder,0.0006442453732425557,False,Excluded by configuration,,,4,Baseline
+NumberOfSuppliments,0.0006301262233714897,False,Outside the MI shortlist,,,4,Baseline
+AgeOfVehicle,0.0005486780061117302,False,Outside the MI shortlist,,,4,Baseline
+AgentType,0.0004939622425650257,False,Outside the MI shortlist,,,4,Baseline
+AccidentArea,0.0004430951779796563,False,Outside the MI shortlist,,,4,Baseline
+DayOfWeek,0.0003880286829629209,False,Outside the MI shortlist,,,4,Baseline
+Year,0.00037779137120841355,False,Outside the MI shortlist,,,4,Baseline
+Days_Policy_Accident,0.0003530056138718711,False,Outside the MI shortlist,,,4,Baseline
+DayOfWeekClaimed,0.0003382853171821561,False,Outside the MI shortlist,,,4,Baseline
+Days_Policy_Claim,0.00016940911061496427,False,Outside the MI shortlist,,,4,Baseline
+WeekOfMonth,0.00014556014658121535,False,Outside the MI shortlist,,,4,Baseline
+NumberOfCars,8.895468129467457e-05,False,Outside the MI shortlist,,,4,Baseline
+PoliceReportFiled,8.312422781382462e-05,False,Outside the MI shortlist,,,4,Baseline
+WeekOfMonthClaimed,8.167589348812704e-05,False,Outside the MI shortlist,,,4,Baseline
+MaritalStatus,6.55661430115017e-05,False,Excluded by configuration,,,4,Baseline
+DriverRating,6.180449595703102e-05,False,Outside the MI shortlist,,,4,Baseline
+WitnessPresent,2.4337264135544092e-05,False,Outside the MI shortlist,,,4,Baseline
+PolicyType,0.01690663497910711,True,Retained,,,4,Pearson + refill
+BasePolicy,0.016120716539091244,True,Retained,,,4,Pearson + refill
+Fault,0.011850118394225345,True,Retained,,,4,Pearson + refill
+VehicleCategory,0.011186817732446085,True,Retained,,,4,Pearson + refill
+PolicyNumber,0.0031387498922372803,False,Excluded by configuration,,,4,Pearson + refill
+AddressChange_Claim,0.002816706693594572,True,Retained,,,4,Pearson + refill
+RepNumber,0.0022466505304072903,False,Excluded by configuration,,,4,Pearson + refill
+PastNumberOfClaims,0.0019973795602633918,True,Retained,,,4,Pearson + refill
+Make,0.0018411612558233217,True,Retained,,,4,Pearson + refill
+Deductible,0.0016100864209354507,True,Retained,,,4,Pearson + refill
+VehiclePrice,0.0015525990597902535,True,Retained,,,4,Pearson + refill
+Month,0.0014341812965120125,True,Retained,,,4,Pearson + refill
+Age,0.0012828626605891902,False,Excluded by configuration,,,4,Pearson + refill
+MonthClaimed,0.0012516600340371732,False,Outside the MI shortlist,,,4,Pearson + refill
+Sex,0.0006778031724081375,False,Excluded by configuration,,,4,Pearson + refill
+AgeOfPolicyHolder,0.0006442453732425557,False,Excluded by configuration,,,4,Pearson + refill
+NumberOfSuppliments,0.0006301262233714897,False,Outside the MI shortlist,,,4,Pearson + refill
+AgeOfVehicle,0.0005486780061117302,False,Outside the MI shortlist,,,4,Pearson + refill
+AgentType,0.0004939622425650257,False,Outside the MI shortlist,,,4,Pearson + refill
+AccidentArea,0.0004430951779796563,False,Outside the MI shortlist,,,4,Pearson + refill
+DayOfWeek,0.0003880286829629209,False,Outside the MI shortlist,,,4,Pearson + refill
+Year,0.00037779137120841355,False,Outside the MI shortlist,,,4,Pearson + refill
+Days_Policy_Accident,0.0003530056138718711,False,Outside the MI shortlist,,,4,Pearson + refill
+DayOfWeekClaimed,0.0003382853171821561,False,Outside the MI shortlist,,,4,Pearson + refill
+Days_Policy_Claim,0.00016940911061496427,False,Outside the MI shortlist,,,4,Pearson + refill
+WeekOfMonth,0.00014556014658121535,False,Outside the MI shortlist,,,4,Pearson + refill
+NumberOfCars,8.895468129467457e-05,False,Outside the MI shortlist,,,4,Pearson + refill
+PoliceReportFiled,8.312422781382462e-05,False,Outside the MI shortlist,,,4,Pearson + refill
+WeekOfMonthClaimed,8.167589348812704e-05,False,Outside the MI shortlist,,,4,Pearson + refill
+MaritalStatus,6.55661430115017e-05,False,Excluded by configuration,,,4,Pearson + refill
+DriverRating,6.180449595703102e-05,False,Outside the MI shortlist,,,4,Pearson + refill
+WitnessPresent,2.4337264135544092e-05,False,Outside the MI shortlist,,,4,Pearson + refill
+PolicyType,0.01690663497910711,True,Retained,,,4,Categorical NMI
+BasePolicy,0.016120716539091244,False,Directional categorical MI redundancy,PolicyType,1.0,4,Categorical NMI
+Fault,0.011850118394225345,True,Retained,,,4,Categorical NMI
+VehicleCategory,0.011186817732446085,False,Directional categorical MI redundancy,PolicyType,1.0,4,Categorical NMI
+PolicyNumber,0.0031387498922372803,False,Excluded by configuration,,,4,Categorical NMI
+AddressChange_Claim,0.002816706693594572,True,Retained,,,4,Categorical NMI
+RepNumber,0.0022466505304072903,False,Excluded by configuration,,,4,Categorical NMI
+PastNumberOfClaims,0.0019973795602633918,True,Retained,,,4,Categorical NMI
+Make,0.0018411612558233217,True,Retained,,,4,Categorical NMI
+Deductible,0.0016100864209354507,True,Retained,,,4,Categorical NMI
+VehiclePrice,0.0015525990597902535,True,Retained,,,4,Categorical NMI
+Month,0.0014341812965120125,True,Retained,,,4,Categorical NMI
+Age,0.0012828626605891902,False,Excluded by configuration,,,4,Categorical NMI
+MonthClaimed,0.0012516600340371732,True,Retained,,,4,Categorical NMI
+Sex,0.0006778031724081375,False,Excluded by configuration,,,4,Categorical NMI
+AgeOfPolicyHolder,0.0006442453732425557,False,Excluded by configuration,,,4,Categorical NMI
+NumberOfSuppliments,0.0006301262233714897,True,Retained,,,4,Categorical NMI
+AgeOfVehicle,0.0005486780061117302,False,Outside the MI shortlist,,,4,Categorical NMI
+AgentType,0.0004939622425650257,False,Outside the MI shortlist,,,4,Categorical NMI
+AccidentArea,0.0004430951779796563,False,Outside the MI shortlist,,,4,Categorical NMI
+DayOfWeek,0.0003880286829629209,False,Outside the MI shortlist,,,4,Categorical NMI
+Year,0.00037779137120841355,False,Outside the MI shortlist,,,4,Categorical NMI
+Days_Policy_Accident,0.0003530056138718711,False,Outside the MI shortlist,,,4,Categorical NMI
+DayOfWeekClaimed,0.0003382853171821561,False,Outside the MI shortlist,,,4,Categorical NMI
+Days_Policy_Claim,0.00016940911061496427,False,Outside the MI shortlist,,,4,Categorical NMI
+WeekOfMonth,0.00014556014658121535,False,Outside the MI shortlist,,,4,Categorical NMI
+NumberOfCars,8.895468129467457e-05,False,Outside the MI shortlist,,,4,Categorical NMI
+PoliceReportFiled,8.312422781382462e-05,False,Outside the MI shortlist,,,4,Categorical NMI
+WeekOfMonthClaimed,8.167589348812704e-05,False,Outside the MI shortlist,,,4,Categorical NMI
+MaritalStatus,6.55661430115017e-05,False,Excluded by configuration,,,4,Categorical NMI
+DriverRating,6.180449595703102e-05,False,Outside the MI shortlist,,,4,Categorical NMI
+WitnessPresent,2.4337264135544092e-05,False,Outside the MI shortlist,,,4,Categorical NMI
+PolicyType,0.01690663497910711,True,Retained,,,4,Tuned singles
+BasePolicy,0.016120716539091244,False,Directional categorical MI redundancy,PolicyType,1.0,4,Tuned singles
+Fault,0.011850118394225345,True,Retained,,,4,Tuned singles
+VehicleCategory,0.011186817732446085,False,Directional categorical MI redundancy,PolicyType,1.0,4,Tuned singles
+PolicyNumber,0.0031387498922372803,False,Excluded by configuration,,,4,Tuned singles
+AddressChange_Claim,0.002816706693594572,True,Retained,,,4,Tuned singles
+RepNumber,0.0022466505304072903,False,Excluded by configuration,,,4,Tuned singles
+PastNumberOfClaims,0.0019973795602633918,True,Retained,,,4,Tuned singles
+Make,0.0018411612558233217,False,Outside the MI shortlist,,,4,Tuned singles
+Deductible,0.0016100864209354507,False,Outside the MI shortlist,,,4,Tuned singles
+VehiclePrice,0.0015525990597902535,False,Outside the MI shortlist,,,4,Tuned singles
+Month,0.0014341812965120125,False,Outside the MI shortlist,,,4,Tuned singles
+Age,0.0012828626605891902,False,Excluded by configuration,,,4,Tuned singles
+MonthClaimed,0.0012516600340371732,False,Outside the MI shortlist,,,4,Tuned singles
+Sex,0.0006778031724081375,False,Excluded by configuration,,,4,Tuned singles
+AgeOfPolicyHolder,0.0006442453732425557,False,Excluded by configuration,,,4,Tuned singles
+NumberOfSuppliments,0.0006301262233714897,False,Outside the MI shortlist,,,4,Tuned singles
+AgeOfVehicle,0.0005486780061117302,False,Outside the MI shortlist,,,4,Tuned singles
+AgentType,0.0004939622425650257,False,Outside the MI shortlist,,,4,Tuned singles
+AccidentArea,0.0004430951779796563,False,Outside the MI shortlist,,,4,Tuned singles
+DayOfWeek,0.0003880286829629209,False,Outside the MI shortlist,,,4,Tuned singles
+Year,0.00037779137120841355,False,Outside the MI shortlist,,,4,Tuned singles
+Days_Policy_Accident,0.0003530056138718711,False,Outside the MI shortlist,,,4,Tuned singles
+DayOfWeekClaimed,0.0003382853171821561,False,Outside the MI shortlist,,,4,Tuned singles
+Days_Policy_Claim,0.00016940911061496427,False,Outside the MI shortlist,,,4,Tuned singles
+WeekOfMonth,0.00014556014658121535,False,Outside the MI shortlist,,,4,Tuned singles
+NumberOfCars,8.895468129467457e-05,False,Outside the MI shortlist,,,4,Tuned singles
+PoliceReportFiled,8.312422781382462e-05,False,Outside the MI shortlist,,,4,Tuned singles
+WeekOfMonthClaimed,8.167589348812704e-05,False,Outside the MI shortlist,,,4,Tuned singles
+MaritalStatus,6.55661430115017e-05,False,Excluded by configuration,,,4,Tuned singles
+DriverRating,6.180449595703102e-05,False,Outside the MI shortlist,,,4,Tuned singles
+WitnessPresent,2.4337264135544092e-05,False,Outside the MI shortlist,,,4,Tuned singles
+PolicyType,0.01690663497910711,True,Retained,,,4,Conditional interactions
+BasePolicy,0.016120716539091244,False,Directional categorical MI redundancy,PolicyType,1.0,4,Conditional interactions
+Fault,0.011850118394225345,True,Retained,,,4,Conditional interactions
+VehicleCategory,0.011186817732446085,False,Directional categorical MI redundancy,PolicyType,1.0,4,Conditional interactions
+PolicyNumber,0.0031387498922372803,False,Excluded by configuration,,,4,Conditional interactions
+AddressChange_Claim,0.002816706693594572,True,Retained,,,4,Conditional interactions
+RepNumber,0.0022466505304072903,False,Excluded by configuration,,,4,Conditional interactions
+PastNumberOfClaims,0.0019973795602633918,True,Retained,,,4,Conditional interactions
+Make,0.0018411612558233217,False,Outside the MI shortlist,,,4,Conditional interactions
+Deductible,0.0016100864209354507,False,Outside the MI shortlist,,,4,Conditional interactions
+VehiclePrice,0.0015525990597902535,False,Outside the MI shortlist,,,4,Conditional interactions
+Month,0.0014341812965120125,False,Outside the MI shortlist,,,4,Conditional interactions
+Age,0.0012828626605891902,False,Excluded by configuration,,,4,Conditional interactions
+MonthClaimed,0.0012516600340371732,False,Outside the MI shortlist,,,4,Conditional interactions
+Sex,0.0006778031724081375,False,Excluded by configuration,,,4,Conditional interactions
+AgeOfPolicyHolder,0.0006442453732425557,False,Excluded by configuration,,,4,Conditional interactions
+NumberOfSuppliments,0.0006301262233714897,False,Outside the MI shortlist,,,4,Conditional interactions
+AgeOfVehicle,0.0005486780061117302,False,Outside the MI shortlist,,,4,Conditional interactions
+AgentType,0.0004939622425650257,False,Outside the MI shortlist,,,4,Conditional interactions
+AccidentArea,0.0004430951779796563,False,Outside the MI shortlist,,,4,Conditional interactions
+DayOfWeek,0.0003880286829629209,False,Outside the MI shortlist,,,4,Conditional interactions
+Year,0.00037779137120841355,False,Outside the MI shortlist,,,4,Conditional interactions
+Days_Policy_Accident,0.0003530056138718711,False,Outside the MI shortlist,,,4,Conditional interactions
+DayOfWeekClaimed,0.0003382853171821561,False,Outside the MI shortlist,,,4,Conditional interactions
+Days_Policy_Claim,0.00016940911061496427,False,Outside the MI shortlist,,,4,Conditional interactions
+WeekOfMonth,0.00014556014658121535,False,Outside the MI shortlist,,,4,Conditional interactions
+NumberOfCars,8.895468129467457e-05,False,Outside the MI shortlist,,,4,Conditional interactions
+PoliceReportFiled,8.312422781382462e-05,False,Outside the MI shortlist,,,4,Conditional interactions
+WeekOfMonthClaimed,8.167589348812704e-05,False,Outside the MI shortlist,,,4,Conditional interactions
+MaritalStatus,6.55661430115017e-05,False,Excluded by configuration,,,4,Conditional interactions
+DriverRating,6.180449595703102e-05,False,Outside the MI shortlist,,,4,Conditional interactions
+WitnessPresent,2.4337264135544092e-05,False,Outside the MI shortlist,,,4,Conditional interactions
+PolicyType,0.016694640961769883,True,Retained,,,5,Baseline
+BasePolicy,0.01602960498282702,True,Retained,,,5,Baseline
+VehicleCategory,0.011711335378640872,True,Retained,,,5,Baseline
+Fault,0.011364407176666558,True,Retained,,,5,Baseline
+Make,0.002405711102470503,True,Retained,,,5,Baseline
+AddressChange_Claim,0.002387880594596949,True,Retained,,,5,Baseline
+Deductible,0.0017740082188333283,True,Retained,,,5,Baseline
+PastNumberOfClaims,0.0016147135604703856,True,Retained,,,5,Baseline
+Month,0.0015153069698192363,True,Retained,,,5,Baseline
+MonthClaimed,0.0015065552234930111,True,Retained,,,5,Baseline
+VehiclePrice,0.0013854613834651574,False,Outside the MI shortlist,,,5,Baseline
+AgeOfPolicyHolder,0.0010199017494876776,False,Excluded by configuration,,,5,Baseline
+NumberOfSuppliments,0.0008140220259478456,False,Outside the MI shortlist,,,5,Baseline
+AgeOfVehicle,0.0006903027839816905,False,Outside the MI shortlist,,,5,Baseline
+AgentType,0.0005143865022065668,False,Outside the MI shortlist,,,5,Baseline
+Days_Policy_Accident,0.0003798823857978457,False,Outside the MI shortlist,,,5,Baseline
+Sex,0.0003362183806556937,False,Excluded by configuration,,,5,Baseline
+AccidentArea,0.00029074304822959,False,Outside the MI shortlist,,,5,Baseline
+PoliceReportFiled,0.000278520785920759,False,Outside the MI shortlist,,,5,Baseline
+DayOfWeekClaimed,0.00027612858274984366,False,Outside the MI shortlist,,,5,Baseline
+Age,0.0002672584518195187,False,Excluded by configuration,,,5,Baseline
+WeekOfMonth,0.0002657713868229987,False,Outside the MI shortlist,,,5,Baseline
+Year,0.00021260125120491774,False,Outside the MI shortlist,,,5,Baseline
+PolicyNumber,0.00016126855135967233,False,Excluded by configuration,,,5,Baseline
+WeekOfMonthClaimed,0.00014044507598919356,False,Outside the MI shortlist,,,5,Baseline
+WitnessPresent,0.00013015729589738374,False,Outside the MI shortlist,,,5,Baseline
+NumberOfCars,0.00012419241905849317,False,Outside the MI shortlist,,,5,Baseline
+DayOfWeek,0.0001194455298415692,False,Outside the MI shortlist,,,5,Baseline
+DriverRating,9.753977076842196e-05,False,Outside the MI shortlist,,,5,Baseline
+Days_Policy_Claim,8.328855768291422e-05,False,Outside the MI shortlist,,,5,Baseline
+MaritalStatus,6.561098845451335e-06,False,Excluded by configuration,,,5,Baseline
+RepNumber,0.0,False,Excluded by configuration,,,5,Baseline
+PolicyType,0.016694640961769883,True,Retained,,,5,Pearson + refill
+BasePolicy,0.01602960498282702,True,Retained,,,5,Pearson + refill
+VehicleCategory,0.011711335378640872,True,Retained,,,5,Pearson + refill
+Fault,0.011364407176666558,True,Retained,,,5,Pearson + refill
+Make,0.002405711102470503,True,Retained,,,5,Pearson + refill
+AddressChange_Claim,0.002387880594596949,True,Retained,,,5,Pearson + refill
+Deductible,0.0017740082188333283,True,Retained,,,5,Pearson + refill
+PastNumberOfClaims,0.0016147135604703856,True,Retained,,,5,Pearson + refill
+Month,0.0015153069698192363,True,Retained,,,5,Pearson + refill
+MonthClaimed,0.0015065552234930111,True,Retained,,,5,Pearson + refill
+VehiclePrice,0.0013854613834651574,False,Outside the MI shortlist,,,5,Pearson + refill
+AgeOfPolicyHolder,0.0010199017494876776,False,Excluded by configuration,,,5,Pearson + refill
+NumberOfSuppliments,0.0008140220259478456,False,Outside the MI shortlist,,,5,Pearson + refill
+AgeOfVehicle,0.0006903027839816905,False,Outside the MI shortlist,,,5,Pearson + refill
+AgentType,0.0005143865022065668,False,Outside the MI shortlist,,,5,Pearson + refill
+Days_Policy_Accident,0.0003798823857978457,False,Outside the MI shortlist,,,5,Pearson + refill
+Sex,0.0003362183806556937,False,Excluded by configuration,,,5,Pearson + refill
+AccidentArea,0.00029074304822959,False,Outside the MI shortlist,,,5,Pearson + refill
+PoliceReportFiled,0.000278520785920759,False,Outside the MI shortlist,,,5,Pearson + refill
+DayOfWeekClaimed,0.00027612858274984366,False,Outside the MI shortlist,,,5,Pearson + refill
+Age,0.0002672584518195187,False,Excluded by configuration,,,5,Pearson + refill
+WeekOfMonth,0.0002657713868229987,False,Outside the MI shortlist,,,5,Pearson + refill
+Year,0.00021260125120491774,False,Outside the MI shortlist,,,5,Pearson + refill
+PolicyNumber,0.00016126855135967233,False,Excluded by configuration,,,5,Pearson + refill
+WeekOfMonthClaimed,0.00014044507598919356,False,Outside the MI shortlist,,,5,Pearson + refill
+WitnessPresent,0.00013015729589738374,False,Outside the MI shortlist,,,5,Pearson + refill
+NumberOfCars,0.00012419241905849317,False,Outside the MI shortlist,,,5,Pearson + refill
+DayOfWeek,0.0001194455298415692,False,Outside the MI shortlist,,,5,Pearson + refill
+DriverRating,9.753977076842196e-05,False,Outside the MI shortlist,,,5,Pearson + refill
+Days_Policy_Claim,8.328855768291422e-05,False,Outside the MI shortlist,,,5,Pearson + refill
+MaritalStatus,6.561098845451335e-06,False,Excluded by configuration,,,5,Pearson + refill
+RepNumber,0.0,False,Excluded by configuration,,,5,Pearson + refill
+PolicyType,0.016694640961769883,True,Retained,,,5,Categorical NMI
+BasePolicy,0.01602960498282702,False,Directional categorical MI redundancy,PolicyType,0.999999999999999,5,Categorical NMI
+VehicleCategory,0.011711335378640872,False,Directional categorical MI redundancy,PolicyType,1.0,5,Categorical NMI
+Fault,0.011364407176666558,True,Retained,,,5,Categorical NMI
+Make,0.002405711102470503,True,Retained,,,5,Categorical NMI
+AddressChange_Claim,0.002387880594596949,True,Retained,,,5,Categorical NMI
+Deductible,0.0017740082188333283,True,Retained,,,5,Categorical NMI
+PastNumberOfClaims,0.0016147135604703856,True,Retained,,,5,Categorical NMI
+Month,0.0015153069698192363,True,Retained,,,5,Categorical NMI
+MonthClaimed,0.0015065552234930111,True,Retained,,,5,Categorical NMI
+VehiclePrice,0.0013854613834651574,True,Retained,,,5,Categorical NMI
+AgeOfPolicyHolder,0.0010199017494876776,False,Excluded by configuration,,,5,Categorical NMI
+NumberOfSuppliments,0.0008140220259478456,True,Retained,,,5,Categorical NMI
+AgeOfVehicle,0.0006903027839816905,False,Outside the MI shortlist,,,5,Categorical NMI
+AgentType,0.0005143865022065668,False,Outside the MI shortlist,,,5,Categorical NMI
+Days_Policy_Accident,0.0003798823857978457,False,Outside the MI shortlist,,,5,Categorical NMI
+Sex,0.0003362183806556937,False,Excluded by configuration,,,5,Categorical NMI
+AccidentArea,0.00029074304822959,False,Outside the MI shortlist,,,5,Categorical NMI
+PoliceReportFiled,0.000278520785920759,False,Outside the MI shortlist,,,5,Categorical NMI
+DayOfWeekClaimed,0.00027612858274984366,False,Outside the MI shortlist,,,5,Categorical NMI
+Age,0.0002672584518195187,False,Excluded by configuration,,,5,Categorical NMI
+WeekOfMonth,0.0002657713868229987,False,Outside the MI shortlist,,,5,Categorical NMI
+Year,0.00021260125120491774,False,Outside the MI shortlist,,,5,Categorical NMI
+PolicyNumber,0.00016126855135967233,False,Excluded by configuration,,,5,Categorical NMI
+WeekOfMonthClaimed,0.00014044507598919356,False,Outside the MI shortlist,,,5,Categorical NMI
+WitnessPresent,0.00013015729589738374,False,Outside the MI shortlist,,,5,Categorical NMI
+NumberOfCars,0.00012419241905849317,False,Outside the MI shortlist,,,5,Categorical NMI
+DayOfWeek,0.0001194455298415692,False,Outside the MI shortlist,,,5,Categorical NMI
+DriverRating,9.753977076842196e-05,False,Outside the MI shortlist,,,5,Categorical NMI
+Days_Policy_Claim,8.328855768291422e-05,False,Outside the MI shortlist,,,5,Categorical NMI
+MaritalStatus,6.561098845451335e-06,False,Excluded by configuration,,,5,Categorical NMI
+RepNumber,0.0,False,Excluded by configuration,,,5,Categorical NMI
+PolicyType,0.016694640961769883,True,Retained,,,5,Tuned singles
+BasePolicy,0.01602960498282702,False,Directional categorical MI redundancy,PolicyType,0.999999999999999,5,Tuned singles
+VehicleCategory,0.011711335378640872,False,Directional categorical MI redundancy,PolicyType,1.0,5,Tuned singles
+Fault,0.011364407176666558,True,Retained,,,5,Tuned singles
+Make,0.002405711102470503,True,Retained,,,5,Tuned singles
+AddressChange_Claim,0.002387880594596949,True,Retained,,,5,Tuned singles
+Deductible,0.0017740082188333283,True,Retained,,,5,Tuned singles
+PastNumberOfClaims,0.0016147135604703856,True,Retained,,,5,Tuned singles
+Month,0.0015153069698192363,True,Retained,,,5,Tuned singles
+MonthClaimed,0.0015065552234930111,True,Retained,,,5,Tuned singles
+VehiclePrice,0.0013854613834651574,True,Retained,,,5,Tuned singles
+AgeOfPolicyHolder,0.0010199017494876776,False,Excluded by configuration,,,5,Tuned singles
+NumberOfSuppliments,0.0008140220259478456,True,Retained,,,5,Tuned singles
+AgeOfVehicle,0.0006903027839816905,True,Retained,,,5,Tuned singles
+AgentType,0.0005143865022065668,True,Retained,,,5,Tuned singles
+Days_Policy_Accident,0.0003798823857978457,True,Retained,,,5,Tuned singles
+Sex,0.0003362183806556937,False,Excluded by configuration,,,5,Tuned singles
+AccidentArea,0.00029074304822959,True,Retained,,,5,Tuned singles
+PoliceReportFiled,0.000278520785920759,True,Retained,,,5,Tuned singles
+DayOfWeekClaimed,0.00027612858274984366,False,Outside the MI shortlist,,,5,Tuned singles
+Age,0.0002672584518195187,False,Excluded by configuration,,,5,Tuned singles
+WeekOfMonth,0.0002657713868229987,False,Outside the MI shortlist,,,5,Tuned singles
+Year,0.00021260125120491774,False,Outside the MI shortlist,,,5,Tuned singles
+PolicyNumber,0.00016126855135967233,False,Excluded by configuration,,,5,Tuned singles
+WeekOfMonthClaimed,0.00014044507598919356,False,Outside the MI shortlist,,,5,Tuned singles
+WitnessPresent,0.00013015729589738374,False,Outside the MI shortlist,,,5,Tuned singles
+NumberOfCars,0.00012419241905849317,False,Outside the MI shortlist,,,5,Tuned singles
+DayOfWeek,0.0001194455298415692,False,Outside the MI shortlist,,,5,Tuned singles
+DriverRating,9.753977076842196e-05,False,Outside the MI shortlist,,,5,Tuned singles
+Days_Policy_Claim,8.328855768291422e-05,False,Outside the MI shortlist,,,5,Tuned singles
+MaritalStatus,6.561098845451335e-06,False,Excluded by configuration,,,5,Tuned singles
+RepNumber,0.0,False,Excluded by configuration,,,5,Tuned singles
+PolicyType,0.016694640961769883,True,Retained,,,5,Conditional interactions
+BasePolicy,0.01602960498282702,False,Directional categorical MI redundancy,PolicyType,0.999999999999999,5,Conditional interactions
+VehicleCategory,0.011711335378640872,False,Directional categorical MI redundancy,PolicyType,1.0,5,Conditional interactions
+Fault,0.011364407176666558,True,Retained,,,5,Conditional interactions
+Make,0.002405711102470503,True,Retained,,,5,Conditional interactions
+AddressChange_Claim,0.002387880594596949,True,Retained,,,5,Conditional interactions
+Deductible,0.0017740082188333283,True,Retained,,,5,Conditional interactions
+PastNumberOfClaims,0.0016147135604703856,True,Retained,,,5,Conditional interactions
+Month,0.0015153069698192363,True,Retained,,,5,Conditional interactions
+MonthClaimed,0.0015065552234930111,True,Retained,,,5,Conditional interactions
+VehiclePrice,0.0013854613834651574,True,Retained,,,5,Conditional interactions
+AgeOfPolicyHolder,0.0010199017494876776,False,Excluded by configuration,,,5,Conditional interactions
+NumberOfSuppliments,0.0008140220259478456,True,Retained,,,5,Conditional interactions
+AgeOfVehicle,0.0006903027839816905,True,Retained,,,5,Conditional interactions
+AgentType,0.0005143865022065668,True,Retained,,,5,Conditional interactions
+Days_Policy_Accident,0.0003798823857978457,True,Retained,,,5,Conditional interactions
+Sex,0.0003362183806556937,False,Excluded by configuration,,,5,Conditional interactions
+AccidentArea,0.00029074304822959,True,Retained,,,5,Conditional interactions
+PoliceReportFiled,0.000278520785920759,True,Retained,,,5,Conditional interactions
+DayOfWeekClaimed,0.00027612858274984366,False,Outside the MI shortlist,,,5,Conditional interactions
+Age,0.0002672584518195187,False,Excluded by configuration,,,5,Conditional interactions
+WeekOfMonth,0.0002657713868229987,False,Outside the MI shortlist,,,5,Conditional interactions
+Year,0.00021260125120491774,False,Outside the MI shortlist,,,5,Conditional interactions
+PolicyNumber,0.00016126855135967233,False,Excluded by configuration,,,5,Conditional interactions
+WeekOfMonthClaimed,0.00014044507598919356,False,Outside the MI shortlist,,,5,Conditional interactions
+WitnessPresent,0.00013015729589738374,False,Outside the MI shortlist,,,5,Conditional interactions
+NumberOfCars,0.00012419241905849317,False,Outside the MI shortlist,,,5,Conditional interactions
+DayOfWeek,0.0001194455298415692,False,Outside the MI shortlist,,,5,Conditional interactions
+DriverRating,9.753977076842196e-05,False,Outside the MI shortlist,,,5,Conditional interactions
+Days_Policy_Claim,8.328855768291422e-05,False,Outside the MI shortlist,,,5,Conditional interactions
+MaritalStatus,6.561098845451335e-06,False,Excluded by configuration,,,5,Conditional interactions
+RepNumber,0.0,False,Excluded by configuration,,,5,Conditional interactions

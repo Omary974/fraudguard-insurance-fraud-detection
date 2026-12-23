@@ -1,0 +1,5 @@
+-r requirements-gui.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+ipykernel==7.4.0
+jupyterlab>=4.5,<5

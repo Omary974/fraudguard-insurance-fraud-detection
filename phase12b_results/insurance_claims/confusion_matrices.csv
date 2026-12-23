@@ -1,0 +1,21 @@
+actual,prediction,claims,ablation
+0,0,514,Baseline
+0,1,88,Baseline
+1,0,67,Baseline
+1,1,131,Baseline
+0,0,514,Pearson + refill
+0,1,88,Pearson + refill
+1,0,67,Pearson + refill
+1,1,131,Pearson + refill
+0,0,514,Categorical NMI
+0,1,88,Categorical NMI
+1,0,67,Categorical NMI
+1,1,131,Categorical NMI
+0,0,512,Tuned singles
+0,1,90,Tuned singles
+1,0,67,Tuned singles
+1,1,131,Tuned singles
+0,0,512,Conditional interactions
+0,1,90,Conditional interactions
+1,0,67,Conditional interactions
+1,1,131,Conditional interactions

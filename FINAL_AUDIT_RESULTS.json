@@ -1,0 +1,533 @@
+{
+  "python": "3.13.14",
+  "notebook_code_cells_executed": 89,
+  "notebook_figures_rendered": 11,
+  "notebook_course_heldout": {
+    "cutoff": 0.26,
+    "metrics": {
+      "Accuracy": 0.83,
+      "Precision": 0.631578947368421,
+      "Recall": 0.7346938775510204,
+      "F1": 0.6792452830188679,
+      "Balanced accuracy": 0.7978105149344505,
+      "Flagged claims": 57,
+      "ROC-AUC": 0.7886200837951074,
+      "Average precision": 0.5483974706146928
+    },
+    "confusion_matrix": [
+      [
+        130,
+        21
+      ],
+      [
+        13,
+        36
+      ]
+    ]
+  },
+  "notebook_course_isolation_forest_oof": {
+    "ROC-AUC": 0.6672371556092487,
+    "Average precision": 0.3956026180404437,
+    "Precision": 0.262002743484225,
+    "Recall": 0.9646464646464646,
+    "Exploratory F1": 0.4120819848975189,
+    "Flagged claims": 729.0,
+    "Fraud prevalence": 0.2475
+  },
+  "reproduced_phase9_nested": {
+    "Accuracy": 0.8575,
+    "Precision": 0.6555555555555556,
+    "Recall": 0.8939393939393939,
+    "F1": 0.7564102564102564,
+    "ROC-AUC": 0.864727004261888,
+    "Average precision": 0.6406768546571108
+  },
+  "configurations_and_results": {
+    "course_app_risk": {
+      "configuration": {
+        "target_column": "fraud_reported",
+        "positive_label": "Y",
+        "excluded_features": [
+          "insured_hobbies",
+          "insured_education_level",
+          "insured_occupation",
+          "insured_relationship",
+          "age",
+          "capital-gains",
+          "capital-loss",
+          "incident_state",
+          "incident_city",
+          "policy_state",
+          "auto_model",
+          "auto_make"
+        ],
+        "discrete_numerical_features": [
+          "policy_deductable",
+          "umbrella_limit",
+          "incident_hour_of_the_day",
+          "number_of_vehicles_involved",
+          "bodily_injuries",
+          "witnesses"
+        ],
+        "missing_values": [
+          "",
+          "?"
+        ],
+        "top_k": 10,
+        "correlation_threshold": 0.8,
+        "test_size": 0.2,
+        "cv_splits": 5,
+        "random_state": 42
+      },
+      "fitted_configuration": {
+        "Method": "Fixed MI-weighted risk scorer",
+        "MI shortlist": 10,
+        "Pearson cutoff": 0.8,
+        "MI exponent": 1,
+        "Smoothing": 10,
+        "Quantile bins": 4
+      },
+      "selected_features": [
+        "incident_severity",
+        "property_claim",
+        "incident_type",
+        "collision_type",
+        "authorities_contacted",
+        "incident_hour_of_the_day",
+        "vehicle_claim",
+        "injury_claim",
+        "umbrella_limit"
+      ],
+      "cutoff": 0.3760690056868201,
+      "training_count": 800,
+      "heldout_count": 200,
+      "heldout": {
+        "accuracy": 0.83,
+        "precision": 0.631578947368421,
+        "recall": 0.7346938775510204,
+        "f1": 0.6792452830188679,
+        "balanced_accuracy": 0.7978105149344505,
+        "roc_auc": 0.7913231517772671,
+        "average_precision": 0.5623481850663332,
+        "flagged_claims": 57
+      },
+      "confusion_matrix": [
+        [
+          130,
+          21
+        ],
+        [
+          13,
+          36
+        ]
+      ],
+      "training_cv": {
+        "accuracy": 0.80625,
+        "precision": 0.5981735159817352,
+        "recall": 0.6616161616161617,
+        "f1": 0.6282973621103117,
+        "balanced_accuracy": 0.7577183798114031,
+        "roc_auc": 0.759543105473338,
+        "average_precision": 0.4946683099699313,
+        "flagged_claims": 219
+      },
+      "training_cv_confusion_matrix": [
+        [
+          514,
+          88
+        ],
+        [
+          67,
+          131
+        ]
+      ]
+    },
+    "course_app_anomaly": {
+      "configuration": {
+        "target_column": "fraud_reported",
+        "positive_label": "Y",
+        "excluded_features": [
+          "insured_hobbies",
+          "insured_education_level",
+          "insured_occupation",
+          "insured_relationship",
+          "age",
+          "capital-gains",
+          "capital-loss",
+          "incident_state",
+          "incident_city",
+          "policy_state",
+          "auto_model",
+          "auto_make"
+        ],
+        "discrete_numerical_features": [
+          "policy_deductable",
+          "umbrella_limit",
+          "incident_hour_of_the_day",
+          "number_of_vehicles_involved",
+          "bodily_injuries",
+          "witnesses"
+        ],
+        "missing_values": [
+          "",
+          "?"
+        ],
+        "top_k": 10,
+        "correlation_threshold": 0.8,
+        "test_size": 0.2,
+        "cv_splits": 5,
+        "random_state": 42
+      },
+      "fitted_configuration": {
+        "Method": "Isolation Forest",
+        "MI shortlist": 10,
+        "Pearson cutoff": 0.8
+      },
+      "selected_features": [
+        "incident_severity",
+        "property_claim",
+        "incident_type",
+        "collision_type",
+        "authorities_contacted",
+        "incident_hour_of_the_day",
+        "vehicle_claim",
+        "injury_claim",
+        "umbrella_limit"
+      ],
+      "cutoff": 0.5,
+      "training_count": 800,
+      "heldout_count": 200,
+      "heldout": {
+        "accuracy": 0.425,
+        "precision": 0.2911392405063291,
+        "recall": 0.9387755102040817,
+        "f1": 0.4444444444444444,
+        "balanced_accuracy": 0.5985268279497229,
+        "roc_auc": 0.6668468711988107,
+        "average_precision": 0.37549620461535443,
+        "flagged_claims": 158
+      },
+      "confusion_matrix": [
+        [
+          39,
+          112
+        ],
+        [
+          3,
+          46
+        ]
+      ]
+    },
+    "oracle_historical_fixed": {
+      "configuration": {
+        "target_column": "FraudFound_P",
+        "positive_label": 1,
+        "excluded_features": [
+          "PolicyNumber",
+          "RepNumber",
+          "Sex",
+          "MaritalStatus",
+          "Age",
+          "AgeOfPolicyHolder"
+        ],
+        "discrete_numerical_features": [
+          "WeekOfMonth",
+          "WeekOfMonthClaimed",
+          "Deductible",
+          "DriverRating",
+          "Year"
+        ],
+        "missing_values": [
+          "?"
+        ],
+        "top_k": 10,
+        "correlation_threshold": 0.8,
+        "test_size": 0.2,
+        "cv_splits": 5,
+        "random_state": 42
+      },
+      "fitted_configuration": {
+        "Method": "Fixed MI-weighted risk scorer",
+        "MI shortlist": 10,
+        "Pearson cutoff": 0.8,
+        "MI exponent": 1,
+        "Smoothing": 10,
+        "Quantile bins": 4
+      },
+      "selected_features": [
+        "PolicyType",
+        "BasePolicy",
+        "VehicleCategory",
+        "Fault",
+        "AddressChange_Claim",
+        "Make",
+        "Deductible",
+        "PastNumberOfClaims",
+        "VehiclePrice",
+        "Month"
+      ],
+      "cutoff": 0.07992669763562454,
+      "training_count": 12336,
+      "heldout_count": 3084,
+      "heldout": {
+        "accuracy": 0.8044747081712063,
+        "precision": 0.1551155115511551,
+        "recall": 0.5081081081081081,
+        "f1": 0.23767383059418457,
+        "balanced_accuracy": 0.6657477415324948,
+        "roc_auc": 0.7462358874914929,
+        "average_precision": 0.1239644456858432,
+        "flagged_claims": 606
+      },
+      "confusion_matrix": [
+        [
+          2387,
+          512
+        ],
+        [
+          91,
+          94
+        ]
+      ],
+      "training_cv": {
+        "accuracy": 0.8112029831387808,
+        "precision": 0.1578494623655914,
+        "recall": 0.497289972899729,
+        "f1": 0.2396343454129938,
+        "balanced_accuracy": 0.6642338810868709,
+        "roc_auc": 0.7341269590916293,
+        "average_precision": 0.12513711025805144,
+        "flagged_claims": 2325
+      },
+      "training_cv_confusion_matrix": [
+        [
+          9640,
+          1958
+        ],
+        [
+          371,
+          367
+        ]
+      ]
+    },
+    "oracle_app_anomaly": {
+      "configuration": {
+        "target_column": "FraudFound_P",
+        "positive_label": 1,
+        "excluded_features": [
+          "PolicyNumber",
+          "RepNumber",
+          "Sex",
+          "MaritalStatus",
+          "Age",
+          "AgeOfPolicyHolder"
+        ],
+        "discrete_numerical_features": [
+          "WeekOfMonth",
+          "WeekOfMonthClaimed",
+          "Deductible",
+          "DriverRating",
+          "Year"
+        ],
+        "missing_values": [
+          "?"
+        ],
+        "top_k": 10,
+        "correlation_threshold": 0.8,
+        "test_size": 0.2,
+        "cv_splits": 5,
+        "random_state": 42
+      },
+      "fitted_configuration": {
+        "Method": "Isolation Forest",
+        "MI shortlist": 10,
+        "Pearson cutoff": 0.8
+      },
+      "selected_features": [
+        "PolicyType",
+        "BasePolicy",
+        "VehicleCategory",
+        "Fault",
+        "AddressChange_Claim",
+        "Make",
+        "Deductible",
+        "PastNumberOfClaims",
+        "VehiclePrice",
+        "Month"
+      ],
+      "cutoff": 0.5,
+      "training_count": 12336,
+      "heldout_count": 3084,
+      "heldout": {
+        "accuracy": 0.9004539559014267,
+        "precision": 0.0763888888888889,
+        "recall": 0.05945945945945946,
+        "f1": 0.0668693009118541,
+        "balanced_accuracy": 0.5067907852661216,
+        "roc_auc": 0.5252836486020342,
+        "average_precision": 0.07703788355422524,
+        "flagged_claims": 144
+      },
+      "confusion_matrix": [
+        [
+          2766,
+          133
+        ],
+        [
+          174,
+          11
+        ]
+      ]
+    },
+    "oracle_app_risk": {
+      "configuration": {
+        "target_column": "FraudFound_P",
+        "positive_label": 1,
+        "excluded_features": [
+          "PolicyNumber",
+          "RepNumber",
+          "Sex",
+          "MaritalStatus",
+          "Age",
+          "AgeOfPolicyHolder"
+        ],
+        "discrete_numerical_features": [
+          "WeekOfMonth",
+          "WeekOfMonthClaimed",
+          "Deductible",
+          "DriverRating",
+          "Year"
+        ],
+        "missing_values": [
+          "?"
+        ],
+        "top_k": 10,
+        "correlation_threshold": 0.8,
+        "test_size": 0.2,
+        "cv_splits": 5,
+        "random_state": 42
+      },
+      "fitted_configuration": {
+        "Method": "Training-validated MI-weighted scorer",
+        "MI shortlist": 6,
+        "Pearson cutoff": 0.8,
+        "MI exponent": 0.5,
+        "Smoothing": 30,
+        "Quantile bins": 4,
+        "Baseline validation F1": 0.23963434541299378,
+        "Baseline validation average precision": 0.12513711025805144,
+        "Categorical redundancy cutoff": 0.95
+      },
+      "selected_features": [
+        "PolicyType",
+        "Fault",
+        "AddressChange_Claim",
+        "Make",
+        "Deductible",
+        "PastNumberOfClaims"
+      ],
+      "cutoff": 0.07235272863452186,
+      "training_count": 12336,
+      "heldout_count": 3084,
+      "heldout": {
+        "accuracy": 0.7924773022049286,
+        "precision": 0.16196136701337296,
+        "recall": 0.5891891891891892,
+        "f1": 0.2540792540792541,
+        "balanced_accuracy": 0.6973196722075645,
+        "roc_auc": 0.8001351817495315,
+        "average_precision": 0.15280232574032107,
+        "flagged_claims": 673
+      },
+      "confusion_matrix": [
+        [
+          2335,
+          564
+        ],
+        [
+          76,
+          109
+        ]
+      ],
+      "training_cv": {
+        "accuracy": 0.806014915693904,
+        "precision": 0.16807059767348576,
+        "recall": 0.5677506775067751,
+        "f1": 0.25936242649334573,
+        "balanced_accuracy": 0.6944633711727701,
+        "roc_auc": 0.7911028955090378,
+        "average_precision": 0.15101608386331458,
+        "flagged_claims": 2493
+      },
+      "training_cv_confusion_matrix": [
+        [
+          9524,
+          2074
+        ],
+        [
+          319,
+          419
+        ]
+      ]
+    }
+  },
+  "protected_file_hashes": {
+    "analysis.ipynb": "a898bca4ad0578de88a01a1666c36f96a2f1860fb78821a2351e67f52b952f05",
+    "app.py": "b630f555b0d6b3f0515ced0e7604d06a16ae6379458acf4ce0ec239ddd026c3d",
+    "detection.py": "5deaaa9117a39c635069de78d818d2bb91c41504421eb9e8f8a3f0d01924ef83",
+    "pipeline.py": "8cd2efc0a6e765489eec20582a49e14548be1cd52e250a05227afe1bbf6aebd9",
+    "adaptive_detection.py": "ba1d48a7ddf4b6cdb04ea03152bca29584c48ec66d55ab0619d1aebcff564e04",
+    "training_setup.py": "578d6fb668e803135515626613b61e267f3c8b0a2407bfcd94dadd69303e7bd1",
+    "phase12b.py": "1afacdb0bae72cefff48a8996f085d8bf754b5a0e409cfd428bfd683061e63e0",
+    "insurance_claims.csv": "be11b9370c0cda353a4519832803d07bb90a494e91dfd9d56a85aa4093ba5378",
+    "fraud_oracle.csv": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+    "artifacts\\insurance_anomaly.joblib": "31e347462068885118271a950ebae1ffd2a4cbdf49e52bbe7e8d14785a8c6e79",
+    "artifacts\\insurance_risk.joblib": "9b7eb99eacc4381b3fcf8925dcad08673fdab9d50cb5dfee4f3fca832504e022",
+    "phase12b_results\\oracle_config.json": "3e9f99b75b67ea21cc838d421ea60e4100ccb5b4c4543b538f8c5840b771eaa8",
+    "phase12b_results\\oracle_confirmed_config.json": "71e80bef811dad2c34cf4705e1c61ab27885b0e42eaf3919ffd9dfe6f477433c",
+    "phase12b_results\\oracle_confirmed_testing_rows.json": "cdc9b33d83dc344a8679fc62867b3cbcaab55ae57214029d71c03f5f18fd0952",
+    "phase12b_results\\oracle_confirmed_training_rows.json": "c3ec7a25ddeea3be32daaa5fdd87dc442335aab9cb83b60cfcb0b1f77b74ce0b",
+    "phase12b_results\\oracle_historical_baseline_reproduction.json": "ec7a7bf7a39bc2d358e922bf1000ccab6615273b2654a90b11a5a83bb5a37efb",
+    "phase12b_results\\oracle_partition_verification.json": "fa7f7d65716eb340a6831656d527ea43325cbeedfc9474498d2c86f4140b578b",
+    "phase12b_results\\oracle_training_rows.json": "c3ec7a25ddeea3be32daaa5fdd87dc442335aab9cb83b60cfcb0b1f77b74ce0b",
+    "phase12b_results\\fraud_oracle\\configurations.csv": "ce6a0998f5f2c59059df04e42ff9132a9b0a587c4af332e7433f1d30e1686e53",
+    "phase12b_results\\fraud_oracle\\confusion_matrices.csv": "7537ff81ba26e6dda4e97b558f1b107710334ab74a4b32359c74fe49edee76e5",
+    "phase12b_results\\fraud_oracle\\feature_decisions.csv": "24f4f2a6f3e2117457979e1effaa24201f1b33fb0a890477ef97a3a231a7c4e9",
+    "phase12b_results\\fraud_oracle\\fold_metrics.csv": "f4b94929073926f20b01a48eec7cbc2e56bbfd5a4dffdaee4894e2985e75b42d",
+    "phase12b_results\\fraud_oracle\\fold_variability.csv": "6f59af1e92cdfb1493eac71cdad796509cd23a9218b1f1a4b8269d67f07b9f62",
+    "phase12b_results\\fraud_oracle\\pooled_metrics.csv": "b74c365a320dd31637a73fb95a7df8c6cb2251c8101161bb0ed8cda3f8d4f1e4",
+    "phase12b_results\\fraud_oracle\\predictions.csv": "c33cc243a4ea1e1d38fbc0df3d176bc294ec5e33d6cb4b5470e901a1c0a73b32",
+    "phase12b_results\\fraud_oracle\\run.json": "151bc16b37b75934d31b3c57a753d6198bc34a7c9075887950371a2696a23bfd",
+    "phase12b_results\\fraud_oracle\\runtime.csv": "079a93dd4350a6f841a87baef3ac7db237ed25f9580ae83bd8c26dd7b2f57239",
+    "phase12b_results\\fraud_oracle\\trials.csv": "dae4a3a9a0744d9e97251ce3cc5c5aab640838104ee2579231a8869b42ee511e",
+    "phase12b_results\\fraud_oracle_confirmed\\configurations.csv": "3abbe882235917212f9c5ccec32a315693e91ed76bc92e57b5ad7fc3f1b66852",
+    "phase12b_results\\fraud_oracle_confirmed\\confusion_matrices.csv": "413966c23132520897f89fad3ed11efcaeb5f492e1340c41460db3caa125e898",
+    "phase12b_results\\fraud_oracle_confirmed\\feature_decisions.csv": "7bf3c83f4dd66f1010eaf441fe0325fbed9bfbab7486f9a53c45f3a363c6ccfe",
+    "phase12b_results\\fraud_oracle_confirmed\\fold_metrics.csv": "39fb789ced7037029ee5b7f1cb97372e0124b544f2b33b8e39165c94695d993e",
+    "phase12b_results\\fraud_oracle_confirmed\\fold_variability.csv": "c103d68eb42d72542472ba0daa87803d3fbcd7a0c3f88e7c431e31422d9abff5",
+    "phase12b_results\\fraud_oracle_confirmed\\pooled_metrics.csv": "99bf3a0534e914e63ca664e7e61821d7d94ff83ccd4a88a4384843a36422db1c",
+    "phase12b_results\\fraud_oracle_confirmed\\predictions.csv": "894c1256988e452353429c402fa186738c4e10b0d0ccf87cfc64b3bd4980618b",
+    "phase12b_results\\fraud_oracle_confirmed\\run.json": "275106a07f0f11a563504cd2c365d6c4e448ebee648eb1f22fb3d068940d9543",
+    "phase12b_results\\fraud_oracle_confirmed\\runtime.csv": "84f0bd23a1b0ea9179d7049c74fdaf7e3ad4a232a1aeb705bb84a6c89acbf89d",
+    "phase12b_results\\fraud_oracle_confirmed\\trials.csv": "46c0e3b74b0ed4d6638b7344fc3147add2ae72f737ac915f194375861c0bd403",
+    "phase12b_results\\insurance_claims\\configurations.csv": "b607ddb0f1842eda7c6e028430e842220fb091f8d8482946a40bfc73f87379d6",
+    "phase12b_results\\insurance_claims\\confusion_matrices.csv": "a304ca786bac5b559eb43c6384ca3052ee01925ee80169cae7002067343bee0b",
+    "phase12b_results\\insurance_claims\\feature_decisions.csv": "91d711624be705e43a770b74e6f27800b98dff060f8b13fa0889df5677dd6b4a",
+    "phase12b_results\\insurance_claims\\fold_metrics.csv": "ec9a67454e70dcca9ee19872be4edf9456ebbd639dd2c28a07280c66fe334f37",
+    "phase12b_results\\insurance_claims\\fold_variability.csv": "35ad2b33a84e7c2e1615567602a61fdf9bb983ffd525f23bc9f3ef2492131659",
+    "phase12b_results\\insurance_claims\\pooled_metrics.csv": "809d2899e5380fd032cb5a6c1373985ba6f0beb301d3512698c4672804647f25",
+    "phase12b_results\\insurance_claims\\predictions.csv": "7a02757b9c1eee9be90ddfb1e91dcb9d88ec0e4bb45eae67a9b0d68614ee9ba9",
+    "phase12b_results\\insurance_claims\\run.json": "a1482827bf006c3edb6a8ceec6984e8d643b763d607b2e4529418e56c1d4ce63",
+    "phase12b_results\\insurance_claims\\runtime.csv": "b3787d57ac5a13b4b03be62a49181093454121fce54284fb5e1c92d565faaacb",
+    "phase12b_results\\insurance_claims\\trials.csv": "1051f8e73ef8e99339555c7cf615ebb7d4cd802e22c50b7f54db844c84c16a4d",
+    "phase12b_results\\insurance_hobbies_comparison\\comparison.csv": "bab467e2011db25734ae081341e730ca8328ca5802c6d8dbf2c61f17c7054aaa",
+    "phase12b_results\\insurance_hobbies_comparison\\confusion_matrices.csv": "af460219da3a9d297a0da34d16e0d00f6e01baea724c38027efbc076f2562fc5",
+    "phase12b_results\\insurance_hobbies_comparison\\enhanced_config.json": "0952bfc9a5757b7a68b1e0a469a521c995c151b04248bc906b98ee2317106d41",
+    "phase12b_results\\insurance_hobbies_comparison\\fold_metrics.csv": "557353dd8c7a0621b0f291fe6d28e18f5e41f4546989bbdd7217f629c1de3917",
+    "phase12b_results\\insurance_hobbies_comparison\\phase9_notebook_thresholds.csv": "4b3347a6655a58e9662bd3840e9ce7b2080f215cc62a74b02a806d6fea82659d",
+    "phase12b_results\\insurance_hobbies_comparison\\predictions.csv": "dd8ffc3f7d91fbf3b12b07a6b584e55e8035923ae9bc1923117d0f2947b61c0d",
+    "phase12b_results\\insurance_hobbies_comparison\\selected_configurations.csv": "61579ef9f68d4980de1225c3fe49bc2d56939a1b2b09e16a9edbfbc38920a8e8",
+    "phase12b_results\\insurance_hobbies_comparison\\training_rows.json": "5aeed4197fef24b72ae7a5f3046c92ace47e6c88e706713ce50277168557ee88",
+    "phase12b_results\\insurance_hobbies_comparison\\trials.csv": "b91c6476574e9da37d3a36ce392537b7611fcec393bc0f503d699a84de1f3dd1"
+  }
+}

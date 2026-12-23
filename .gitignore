@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+audit_reruns/
+
+# Local datasets, exports, model binaries, and submission backups
+/*.csv
+/*.zip
+/*.joblib
+/*.pkl
+/.local/
+/artifacts/
+/phase12b_results/**/predictions.csv
+/phase12b_results/**/trials.csv
+/phase12b_results/fraud_oracle/
+/phase12b_results/oracle_config.json
+/phase12b_results/oracle_partition_verification.json
+/phase12b_results/oracle_training_rows.json
+/screenshots/*
+!/screenshots/phase12c-course-dashboard.png
+
+# Local configuration and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db

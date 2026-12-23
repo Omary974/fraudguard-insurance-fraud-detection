@@ -1,0 +1,70 @@
+{
+  "source_sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "dataset_shape": [
+    15420,
+    33
+  ],
+  "course_adapter": false,
+  "detector_mode": "risk",
+  "row_manifest_convention": "Zero-based CSV data row positions in split order, before duplicate removal.",
+  "training": {
+    "rows": 12336,
+    "negative": 11598,
+    "positive": 738
+  },
+  "historical_test": {
+    "rows": 3084,
+    "negative": 2899,
+    "positive": 185
+  },
+  "reported": {
+    "accuracy": 0.804,
+    "precision": 0.155,
+    "recall": 0.508,
+    "f1": 0.238,
+    "roc_auc": 0.746,
+    "average_precision": 0.124,
+    "threshold": 0.0799267,
+    "confusion_matrix": [
+      [
+        2387,
+        512
+      ],
+      [
+        91,
+        94
+      ]
+    ]
+  },
+  "reproduced": {
+    "accuracy": 0.8044747081712063,
+    "precision": 0.1551155115511551,
+    "recall": 0.5081081081081081,
+    "f1": 0.23767383059418457,
+    "roc_auc": 0.7462358874914929,
+    "average_precision": 0.1239644456858432,
+    "threshold": 0.07992669763562454,
+    "confusion_matrix": [
+      [
+        2387,
+        512
+      ],
+      [
+        91,
+        94
+      ]
+    ]
+  },
+  "selected_features": [
+    "PolicyType",
+    "BasePolicy",
+    "VehicleCategory",
+    "Fault",
+    "AddressChange_Claim",
+    "Make",
+    "Deductible",
+    "PastNumberOfClaims",
+    "VehiclePrice",
+    "Month"
+  ]
+}

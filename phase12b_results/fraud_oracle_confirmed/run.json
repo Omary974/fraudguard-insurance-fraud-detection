@@ -1,0 +1,43 @@
+{
+  "source": "fraud_oracle.csv",
+  "source_sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "training_rows": 12336,
+  "training_features": 32,
+  "positive_training_rows": 738,
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "scoring_grid_size": 48,
+  "interaction_blends": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "config": {
+    "target_column": "FraudFound_P",
+    "positive_label": 1,
+    "excluded_features": [
+      "PolicyNumber",
+      "RepNumber",
+      "Sex",
+      "MaritalStatus",
+      "Age",
+      "AgeOfPolicyHolder"
+    ],
+    "discrete_numerical_features": [
+      "WeekOfMonth",
+      "WeekOfMonthClaimed",
+      "Deductible",
+      "DriverRating",
+      "Year"
+    ],
+    "missing_values": [
+      "?"
+    ],
+    "top_k": 10,
+    "correlation_threshold": 0.8,
+    "test_size": 0.2,
+    "cv_splits": 5,
+    "random_state": 42
+  },
+  "runtime_seconds": 83.94611879999866
+}

@@ -1,0 +1,34 @@
+{
+  "target_column": "fraud_reported",
+  "positive_label": "Y",
+  "excluded_features": [
+    "insured_education_level",
+    "insured_occupation",
+    "insured_relationship",
+    "age",
+    "capital-gains",
+    "capital-loss",
+    "incident_state",
+    "incident_city",
+    "policy_state",
+    "auto_model",
+    "auto_make"
+  ],
+  "discrete_numerical_features": [
+    "policy_deductable",
+    "umbrella_limit",
+    "incident_hour_of_the_day",
+    "number_of_vehicles_involved",
+    "bodily_injuries",
+    "witnesses"
+  ],
+  "missing_values": [
+    "",
+    "?"
+  ],
+  "top_k": 10,
+  "correlation_threshold": 0.8,
+  "test_size": 0.2,
+  "cv_splits": 5,
+  "random_state": 42
+}

@@ -1,0 +1,13 @@
+actual,prediction,claims,detector
+0,0,514,Conservative
+0,1,88,Conservative
+1,0,67,Conservative
+1,1,131,Conservative
+0,0,509,Phase 9 enhanced
+0,1,93,Phase 9 enhanced
+1,0,21,Phase 9 enhanced
+1,1,177,Phase 9 enhanced
+0,0,508,Phase 12B tuned singles
+0,1,94,Phase 12B tuned singles
+1,0,22,Phase 12B tuned singles
+1,1,176,Phase 12B tuned singles
